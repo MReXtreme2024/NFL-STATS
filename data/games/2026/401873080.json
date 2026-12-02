@@ -32,7 +32,7 @@
               "passingTouchdowns": "2",
               "interceptions": "1",
               "sacks-sackYardsLost": "3-26",
-              "adjQBR": "87.3",
+              "adjQBR": "87.1",
               "QBRating": "110.9"
             },
             "rushing": {
@@ -542,7 +542,7 @@
       "players": [
         {
           "id": "4360698",
-          "name": "Joe Milton",
+          "name": "Joe Milton III",
           "stats": {
             "passing": {
               "completions/passingAttempts": "21/31",
@@ -551,7 +551,7 @@
               "passingTouchdowns": "3",
               "interceptions": "1",
               "sacks-sackYardsLost": "5-30",
-              "adjQBR": "78.9",
+              "adjQBR": "78.6",
               "QBRating": "121.8"
             },
             "rushing": {
@@ -1126,7 +1126,7 @@
     }
   ],
   "odds": {
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "homeId": "6",
     "spread": -9.5,
     "overUnder": 49.5
