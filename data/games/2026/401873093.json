@@ -795,7 +795,7 @@
             },
             "defensive": {
               "totalTackles": "7",
-              "soloTackles": "4",
+              "soloTackles": "3",
               "sacks": "1",
               "tacklesForLoss": "0",
               "passesDefended": "0",
@@ -836,7 +836,7 @@
           "name": "Kevin Byard",
           "stats": {
             "defensive": {
-              "totalTackles": "9",
+              "totalTackles": "10",
               "soloTackles": "4",
               "sacks": "0",
               "tacklesForLoss": "0",
@@ -942,7 +942,7 @@
           "stats": {
             "defensive": {
               "totalTackles": "3",
-              "soloTackles": "2",
+              "soloTackles": "1",
               "sacks": "0",
               "tacklesForLoss": "0",
               "passesDefended": "0",
@@ -961,6 +961,21 @@
               "sacks": "1",
               "tacklesForLoss": "1",
               "passesDefended": "1",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "4890074",
+          "name": "Erick Hunter",
+          "stats": {
+            "defensive": {
+              "totalTackles": "2",
+              "soloTackles": "1",
+              "sacks": "0",
+              "tacklesForLoss": "1",
+              "passesDefended": "0",
               "QBHits": "0",
               "defensiveTouchdowns": "0"
             }
@@ -1029,21 +1044,6 @@
         {
           "id": "4567171",
           "name": "Eric Gregory",
-          "stats": {
-            "defensive": {
-              "totalTackles": "1",
-              "soloTackles": "1",
-              "sacks": "0",
-              "tacklesForLoss": "1",
-              "passesDefended": "0",
-              "QBHits": "0",
-              "defensiveTouchdowns": "0"
-            }
-          }
-        },
-        {
-          "id": "4890074",
-          "name": "Erick Hunter",
           "stats": {
             "defensive": {
               "totalTackles": "1",

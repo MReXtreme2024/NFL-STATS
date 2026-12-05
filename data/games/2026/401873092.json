@@ -619,7 +619,7 @@
               "passingTouchdowns": "0",
               "interceptions": "1",
               "sacks-sackYardsLost": "1-6",
-              "adjQBR": "53.7",
+              "adjQBR": "53.6",
               "QBRating": "68.8"
             },
             "rushing": {
@@ -947,7 +947,7 @@
               "sacks": "1",
               "tacklesForLoss": "1",
               "passesDefended": "0",
-              "QBHits": "2",
+              "QBHits": "3",
               "defensiveTouchdowns": "0"
             }
           }
@@ -1202,7 +1202,7 @@
     {
       "teamId": "22",
       "scoringType": "TD",
-      "text": "Tyler Allgeier 13 Yd pass from Josh Johnson  (Chad Ryland Kick)"
+      "text": "Tyler Allgeier 13 Yd pass from Josh Johnson (Chad Ryland Kick)"
     },
     {
       "teamId": "28",

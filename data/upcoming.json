@@ -2,19 +2,6 @@
   "label": "Week 13",
   "games": [
     {
-      "id": "401873096",
-      "start": "2026-12-04T01:15Z",
-      "homeId": "14",
-      "awayId": "12",
-      "neutral": false,
-      "odds": {
-        "provider": "DraftKings",
-        "homeId": "14",
-        "spread": 2.5,
-        "overUnder": 42.5
-      }
-    },
-    {
       "id": "401873098",
       "start": "2026-12-06T18:00Z",
       "homeId": "1",
@@ -23,8 +10,8 @@
       "odds": {
         "provider": "DraftKings",
         "homeId": "1",
-        "spread": 5.5,
-        "overUnder": 54.5
+        "spread": 6.5,
+        "overUnder": 53.5
       }
     },
     {
@@ -36,8 +23,8 @@
       "odds": {
         "provider": "DraftKings",
         "homeId": "3",
-        "spread": -3.5,
-        "overUnder": 46.5
+        "spread": -3,
+        "overUnder": 43.5
       }
     },
     {
@@ -49,8 +36,8 @@
       "odds": {
         "provider": "DraftKings",
         "homeId": "5",
-        "spread": 6.5,
-        "overUnder": 42.5
+        "spread": 7,
+        "overUnder": 40.5
       }
     },
     {
@@ -62,8 +49,8 @@
       "odds": {
         "provider": "DraftKings",
         "homeId": "10",
-        "spread": 4.5,
-        "overUnder": 45.5
+        "spread": 3.5,
+        "overUnder": 43.5
       }
     },
     {
@@ -75,7 +62,7 @@
       "odds": {
         "provider": "DraftKings",
         "homeId": "18",
-        "spread": 6.5,
+        "spread": 5.5,
         "overUnder": 43.5
       }
     },
@@ -101,8 +88,8 @@
       "odds": {
         "provider": "DraftKings",
         "homeId": "27",
-        "spread": -7,
-        "overUnder": 40.5
+        "spread": -6,
+        "overUnder": 41.5
       }
     },
     {
@@ -127,8 +114,8 @@
       "odds": {
         "provider": "DraftKings",
         "homeId": "22",
-        "spread": 4.5,
-        "overUnder": 38.5
+        "spread": 3.5,
+        "overUnder": 37.5
       }
     },
     {
@@ -140,8 +127,8 @@
       "odds": {
         "provider": "DraftKings",
         "homeId": "16",
-        "spread": -6.5,
-        "overUnder": 43.5
+        "spread": -7,
+        "overUnder": 44.5
       }
     },
     {
@@ -153,8 +140,8 @@
       "odds": {
         "provider": "DraftKings",
         "homeId": "17",
-        "spread": 9.5,
-        "overUnder": 42.5
+        "spread": 8.5,
+        "overUnder": 44.5
       }
     },
     {
@@ -166,8 +153,8 @@
       "odds": {
         "provider": "DraftKings",
         "homeId": "23",
-        "spread": 2.5,
-        "overUnder": 39.5
+        "spread": 1.5,
+        "overUnder": 36.5
       }
     },
     {

@@ -32,7 +32,7 @@
               "passingTouchdowns": "0",
               "interceptions": "2",
               "sacks-sackYardsLost": "2-17",
-              "adjQBR": "35.8",
+              "adjQBR": "35.6",
               "QBRating": "18.3"
             },
             "rushing": {
@@ -262,6 +262,21 @@
           }
         },
         {
+          "id": "4044133",
+          "name": "Sam Franklin Jr.",
+          "stats": {
+            "defensive": {
+              "totalTackles": "3",
+              "soloTackles": "2",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "0",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
           "id": "3116733",
           "name": "Bradley Chubb",
           "stats": {
@@ -307,21 +322,6 @@
           }
         },
         {
-          "id": "4044133",
-          "name": "Sam Franklin Jr.",
-          "stats": {
-            "defensive": {
-              "totalTackles": "2",
-              "soloTackles": "2",
-              "sacks": "0",
-              "tacklesForLoss": "0",
-              "passesDefended": "0",
-              "QBHits": "0",
-              "defensiveTouchdowns": "0"
-            }
-          }
-        },
-        {
           "id": "4594321",
           "name": "Kaleb Elarms-Orr",
           "stats": {
@@ -357,21 +357,6 @@
           "stats": {
             "defensive": {
               "totalTackles": "2",
-              "soloTackles": "1",
-              "sacks": "0",
-              "tacklesForLoss": "0",
-              "passesDefended": "0",
-              "QBHits": "0",
-              "defensiveTouchdowns": "0"
-            }
-          }
-        },
-        {
-          "id": "4033234",
-          "name": "Michael Hoecht",
-          "stats": {
-            "defensive": {
-              "totalTackles": "1",
               "soloTackles": "1",
               "sacks": "0",
               "tacklesForLoss": "0",
@@ -448,6 +433,21 @@
             "defensive": {
               "totalTackles": "1",
               "soloTackles": "1",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "0",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "4033234",
+          "name": "Michael Hoecht",
+          "stats": {
+            "defensive": {
+              "totalTackles": "1",
+              "soloTackles": "0",
               "sacks": "0",
               "tacklesForLoss": "0",
               "passesDefended": "0",

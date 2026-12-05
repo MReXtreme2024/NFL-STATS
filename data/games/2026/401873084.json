@@ -225,8 +225,8 @@
           "name": "Ivan Pace Jr.",
           "stats": {
             "defensive": {
-              "totalTackles": "10",
-              "soloTackles": "7",
+              "totalTackles": "11",
+              "soloTackles": "8",
               "sacks": "0",
               "tacklesForLoss": "1",
               "passesDefended": "0",
@@ -336,21 +336,6 @@
           }
         },
         {
-          "id": "5093973",
-          "name": "Levi Drake Rodriguez",
-          "stats": {
-            "defensive": {
-              "totalTackles": "3",
-              "soloTackles": "3",
-              "sacks": "0",
-              "tacklesForLoss": "0",
-              "passesDefended": "0",
-              "QBHits": "0",
-              "defensiveTouchdowns": "0"
-            }
-          }
-        },
-        {
           "id": "3133487",
           "name": "Andrew Van Ginkel",
           "stats": {
@@ -361,6 +346,21 @@
               "tacklesForLoss": "1",
               "passesDefended": "0",
               "QBHits": "2",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "5093973",
+          "name": "Levi Drake Rodriguez",
+          "stats": {
+            "defensive": {
+              "totalTackles": "2",
+              "soloTackles": "2",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "0",
+              "QBHits": "0",
               "defensiveTouchdowns": "0"
             }
           }
@@ -589,7 +589,7 @@
               "passingTouchdowns": "0",
               "interceptions": "3",
               "sacks-sackYardsLost": "3-20",
-              "adjQBR": "26.5",
+              "adjQBR": "26.6",
               "QBRating": "52.8"
             },
             "rushing": {

@@ -633,7 +633,7 @@
               "passingTouchdowns": "1",
               "interceptions": "0",
               "sacks-sackYardsLost": "2-13",
-              "adjQBR": "80.7",
+              "adjQBR": "80.6",
               "QBRating": "116.3"
             },
             "rushing": {
@@ -958,6 +958,21 @@
           }
         },
         {
+          "id": "4426676",
+          "name": "Jowon Briggs",
+          "stats": {
+            "defensive": {
+              "totalTackles": "3",
+              "soloTackles": "0",
+              "sacks": "0.5",
+              "tacklesForLoss": "0",
+              "passesDefended": "0",
+              "QBHits": "1",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
           "id": "4695404",
           "name": "Isaiah Davis",
           "stats": {
@@ -983,21 +998,6 @@
               "yardsPerPuntReturn": "11.8",
               "longPuntReturn": "19",
               "puntReturnTouchdowns": "0"
-            }
-          }
-        },
-        {
-          "id": "4362840",
-          "name": "Kingsley Enagbare",
-          "stats": {
-            "defensive": {
-              "totalTackles": "2",
-              "soloTackles": "1",
-              "sacks": "1",
-              "tacklesForLoss": "1",
-              "passesDefended": "0",
-              "QBHits": "1",
-              "defensiveTouchdowns": "0"
             }
           }
         },
@@ -1047,14 +1047,14 @@
           }
         },
         {
-          "id": "4426676",
-          "name": "Jowon Briggs",
+          "id": "4362840",
+          "name": "Kingsley Enagbare",
           "stats": {
             "defensive": {
-              "totalTackles": "2",
-              "soloTackles": "0",
-              "sacks": "0.5",
-              "tacklesForLoss": "0",
+              "totalTackles": "1",
+              "soloTackles": "1",
+              "sacks": "1",
+              "tacklesForLoss": "1",
               "passesDefended": "0",
               "QBHits": "1",
               "defensiveTouchdowns": "0"
