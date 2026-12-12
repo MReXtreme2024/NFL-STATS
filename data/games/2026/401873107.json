@@ -32,7 +32,7 @@
               "passingTouchdowns": "1",
               "interceptions": "1",
               "sacks-sackYardsLost": "0-0",
-              "adjQBR": "78.0",
+              "adjQBR": "77.9",
               "QBRating": "97.8"
             },
             "rushing": {
@@ -525,7 +525,7 @@
               "passingTouchdowns": "1",
               "interceptions": "1",
               "sacks-sackYardsLost": "1-9",
-              "adjQBR": "62.2",
+              "adjQBR": "62.1",
               "QBRating": "78.8"
             },
             "rushing": {
@@ -707,7 +707,7 @@
           "stats": {
             "defensive": {
               "totalTackles": "8",
-              "soloTackles": "3",
+              "soloTackles": "2",
               "sacks": "0",
               "tacklesForLoss": "0",
               "passesDefended": "0",
@@ -767,6 +767,21 @@
           }
         },
         {
+          "id": "4243956",
+          "name": "Reed Blankenship",
+          "stats": {
+            "defensive": {
+              "totalTackles": "5",
+              "soloTackles": "2",
+              "sacks": "0",
+              "tacklesForLoss": "1",
+              "passesDefended": "0",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
           "id": "4241394",
           "name": "Kenneth Murray Jr.",
           "stats": {
@@ -775,21 +790,6 @@
               "soloTackles": "2",
               "sacks": "0",
               "tacklesForLoss": "0",
-              "passesDefended": "0",
-              "QBHits": "0",
-              "defensiveTouchdowns": "0"
-            }
-          }
-        },
-        {
-          "id": "4243956",
-          "name": "Reed Blankenship",
-          "stats": {
-            "defensive": {
-              "totalTackles": "4",
-              "soloTackles": "2",
-              "sacks": "0",
-              "tacklesForLoss": "1",
               "passesDefended": "0",
               "QBHits": "0",
               "defensiveTouchdowns": "0"

@@ -2,19 +2,6 @@
   "label": "Week 14",
   "games": [
     {
-      "id": "401873109",
-      "start": "2026-12-11T01:15Z",
-      "homeId": "17",
-      "awayId": "16",
-      "neutral": false,
-      "odds": {
-        "provider": "DraftKings",
-        "homeId": "17",
-        "spread": 4.5,
-        "overUnder": 39.5
-      }
-    },
-    {
       "id": "401873119",
       "start": "2026-12-13T18:00Z",
       "homeId": "4",
@@ -24,7 +11,7 @@
         "provider": "DraftKings",
         "homeId": "4",
         "spread": 2.5,
-        "overUnder": 47.5
+        "overUnder": 48.5
       }
     },
     {
@@ -36,8 +23,8 @@
       "odds": {
         "provider": "DraftKings",
         "homeId": "5",
-        "spread": -4.5,
-        "overUnder": 36.5
+        "spread": -3,
+        "overUnder": 35.5
       }
     },
     {
@@ -49,8 +36,8 @@
       "odds": {
         "provider": "DraftKings",
         "homeId": "8",
-        "spread": -7.5,
-        "overUnder": 54.5
+        "spread": -10,
+        "overUnder": 53.5
       }
     },
     {
@@ -62,8 +49,8 @@
       "odds": {
         "provider": "DraftKings",
         "homeId": "15",
-        "spread": 16.5,
-        "overUnder": 43.5
+        "spread": 15.5,
+        "overUnder": 40.5
       }
     },
     {
@@ -89,7 +76,7 @@
         "provider": "DraftKings",
         "homeId": "21",
         "spread": -3,
-        "overUnder": 41.5
+        "overUnder": 42.5
       }
     },
     {
@@ -101,8 +88,8 @@
       "odds": {
         "provider": "DraftKings",
         "homeId": "28",
-        "spread": 2.5,
-        "overUnder": 44.5
+        "spread": 3,
+        "overUnder": 45.5
       }
     },
     {
@@ -166,8 +153,8 @@
       "odds": {
         "provider": "DraftKings",
         "homeId": "26",
-        "spread": -7,
-        "overUnder": 40.5
+        "spread": -9.5,
+        "overUnder": 39.5
       }
     },
     {
@@ -180,7 +167,7 @@
         "provider": "DraftKings",
         "homeId": "9",
         "spread": 2.5,
-        "overUnder": 49.5
+        "overUnder": 50.5
       }
     },
     {
@@ -193,7 +180,7 @@
         "provider": "DraftKings",
         "homeId": "30",
         "spread": -6.5,
-        "overUnder": 39.5
+        "overUnder": 38.5
       }
     }
   ]

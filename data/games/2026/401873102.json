@@ -32,7 +32,7 @@
               "passingTouchdowns": "2",
               "interceptions": "0",
               "sacks-sackYardsLost": "1-10",
-              "adjQBR": "90.3",
+              "adjQBR": "90.2",
               "QBRating": "139.6"
             },
             "rushing": {
@@ -542,7 +542,7 @@
               "passingTouchdowns": "0",
               "interceptions": "0",
               "sacks-sackYardsLost": "2-12",
-              "adjQBR": "63.2",
+              "adjQBR": "62.9",
               "QBRating": "92.4"
             },
             "rushing": {
@@ -721,7 +721,7 @@
           "stats": {
             "defensive": {
               "totalTackles": "13",
-              "soloTackles": "10",
+              "soloTackles": "9",
               "sacks": "0",
               "tacklesForLoss": "0",
               "passesDefended": "0",
@@ -851,6 +851,21 @@
           }
         },
         {
+          "id": "4361422",
+          "name": "Odafe Oweh",
+          "stats": {
+            "defensive": {
+              "totalTackles": "3",
+              "soloTackles": "0",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "0",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
           "id": "5081392",
           "name": "Joshua Josephs",
           "stats": {
@@ -917,21 +932,6 @@
             "defensive": {
               "totalTackles": "2",
               "soloTackles": "1",
-              "sacks": "0",
-              "tacklesForLoss": "0",
-              "passesDefended": "0",
-              "QBHits": "0",
-              "defensiveTouchdowns": "0"
-            }
-          }
-        },
-        {
-          "id": "4361422",
-          "name": "Odafe Oweh",
-          "stats": {
-            "defensive": {
-              "totalTackles": "2",
-              "soloTackles": "0",
               "sacks": "0",
               "tacklesForLoss": "0",
               "passesDefended": "0",

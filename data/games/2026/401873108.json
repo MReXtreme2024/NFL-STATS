@@ -32,7 +32,7 @@
               "passingTouchdowns": "0",
               "interceptions": "0",
               "sacks-sackYardsLost": "1-9",
-              "adjQBR": "78.2",
+              "adjQBR": "78.0",
               "QBRating": "102.4"
             },
             "rushing": {
@@ -286,6 +286,21 @@
           }
         },
         {
+          "id": "4605491",
+          "name": "Connor O'Toole",
+          "stats": {
+            "defensive": {
+              "totalTackles": "4",
+              "soloTackles": "3",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "0",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
           "id": "4869523",
           "name": "Nick Emmanwori",
           "stats": {
@@ -331,21 +346,6 @@
           }
         },
         {
-          "id": "4605491",
-          "name": "Connor O'Toole",
-          "stats": {
-            "defensive": {
-              "totalTackles": "3",
-              "soloTackles": "3",
-              "sacks": "0",
-              "tacklesForLoss": "0",
-              "passesDefended": "0",
-              "QBHits": "0",
-              "defensiveTouchdowns": "0"
-            }
-          }
-        },
-        {
           "id": "2980100",
           "name": "Dante Fowler Jr.",
           "stats": {
@@ -371,21 +371,6 @@
               "tacklesForLoss": "0",
               "passesDefended": "0",
               "QBHits": "1",
-              "defensiveTouchdowns": "0"
-            }
-          }
-        },
-        {
-          "id": "4364623",
-          "name": "Patrick O'Connell",
-          "stats": {
-            "defensive": {
-              "totalTackles": "3",
-              "soloTackles": "2",
-              "sacks": "0",
-              "tacklesForLoss": "0",
-              "passesDefended": "0",
-              "QBHits": "0",
               "defensiveTouchdowns": "0"
             }
           }
@@ -438,6 +423,21 @@
         {
           "id": "4243176",
           "name": "Brady Russell",
+          "stats": {
+            "defensive": {
+              "totalTackles": "2",
+              "soloTackles": "2",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "0",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "4364623",
+          "name": "Patrick O'Connell",
           "stats": {
             "defensive": {
               "totalTackles": "2",
@@ -584,7 +584,7 @@
               "passingTouchdowns": "1",
               "interceptions": "2",
               "sacks-sackYardsLost": "2-13",
-              "adjQBR": "58.0",
+              "adjQBR": "57.9",
               "QBRating": "70.3"
             },
             "rushing": {
@@ -794,12 +794,12 @@
           }
         },
         {
-          "id": "4685400",
-          "name": "Shemar James",
+          "id": "4046523",
+          "name": "Rashan Gary",
           "stats": {
             "defensive": {
               "totalTackles": "7",
-              "soloTackles": "5",
+              "soloTackles": "4",
               "sacks": "0",
               "tacklesForLoss": "0",
               "passesDefended": "0",
@@ -839,12 +839,12 @@
           }
         },
         {
-          "id": "4046523",
-          "name": "Rashan Gary",
+          "id": "4685400",
+          "name": "Shemar James",
           "stats": {
             "defensive": {
               "totalTackles": "6",
-              "soloTackles": "3",
+              "soloTackles": "4",
               "sacks": "0",
               "tacklesForLoss": "0",
               "passesDefended": "0",

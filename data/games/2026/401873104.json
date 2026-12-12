@@ -32,7 +32,7 @@
               "passingTouchdowns": "3",
               "interceptions": "1",
               "sacks-sackYardsLost": "4-33",
-              "adjQBR": "38.8",
+              "adjQBR": "38.6",
               "QBRating": "137.2"
             },
             "rushing": {
@@ -570,7 +570,7 @@
               "passingTouchdowns": "2",
               "interceptions": "2",
               "sacks-sackYardsLost": "1-15",
-              "adjQBR": "23.6",
+              "adjQBR": "23.4",
               "QBRating": "63.8"
             },
             "rushing": {
@@ -850,7 +850,7 @@
               "soloTackles": "3",
               "sacks": "0",
               "tacklesForLoss": "0",
-              "passesDefended": "0",
+              "passesDefended": "1",
               "QBHits": "0",
               "defensiveTouchdowns": "0"
             }
@@ -895,7 +895,7 @@
               "soloTackles": "3",
               "sacks": "0",
               "tacklesForLoss": "0",
-              "passesDefended": "2",
+              "passesDefended": "1",
               "QBHits": "0",
               "defensiveTouchdowns": "1"
             },
