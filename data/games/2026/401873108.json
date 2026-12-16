@@ -32,7 +32,7 @@
               "passingTouchdowns": "0",
               "interceptions": "0",
               "sacks-sackYardsLost": "1-9",
-              "adjQBR": "78.0",
+              "adjQBR": "78.5",
               "QBRating": "102.4"
             },
             "rushing": {
@@ -584,7 +584,7 @@
               "passingTouchdowns": "1",
               "interceptions": "2",
               "sacks-sackYardsLost": "2-13",
-              "adjQBR": "57.9",
+              "adjQBR": "59.5",
               "QBRating": "70.3"
             },
             "rushing": {
@@ -612,7 +612,7 @@
               "passingTouchdowns": "0",
               "interceptions": "0",
               "sacks-sackYardsLost": "0-0",
-              "adjQBR": "95.4",
+              "adjQBR": "95.7",
               "QBRating": "85.4"
             }
           }

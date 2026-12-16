@@ -6,34 +6,34 @@ Smart steadying settings in config.json: pass 100, rush 25, rec 40, td 400.
 
 | Option | Pass yds | Rush yds | Rec yds | Rec | TD | Overall vs All team games |
 |---|---:|---:|---:|---:|---:|---:|
-| All team games | 99.33 | 5.50 | 14.00 | 1.27 | 0.27 | 0.0% |
-| Games he played | 35.33 | 7.00 | 12.40 | 1.20 | 0.32 | -7.3% |
-| Smart | 20.67 | 7.17 | 13.67 | 1.13 | 0.27 | -12.4% |
-| Smart+ (tracking) | 28.00 | 7.33 | 13.73 | 1.27 | 0.25 | -9.8% |
-| Smart + market (tracking) | 22.00 | 7.00 | 13.67 | 1.13 | 0.23 | -15.6% |
-| Claude's formula (upcoming games) | 27.33 | 2.50 | 17.47 | 1.47 | 0.18 | -24.2% |
+| All team games | 88.72 | 12.07 | 15.94 | 1.42 | 0.35 | 0.0% |
+| Games he played | 65.94 | 12.08 | 16.43 | 1.27 | 0.41 | -3.0% |
+| Smart | 64.28 | 11.95 | 16.44 | 1.30 | 0.37 | -5.4% |
+| Smart+ (tracking) | 61.39 | 12.18 | 16.26 | 1.29 | 0.37 | -6.4% |
+| Smart + market (tracking) | 65.97 | 11.70 | 16.44 | 1.30 | 0.37 | -5.9% |
+| Claude's formula (upcoming games) | 46.83 | 11.59 | 16.78 | 1.44 | 0.34 | -9.4% |
 
-Average miss per player per game (lower is better). Players scored: Pass yds 3, Rush yds 12, Rec yds 15, Rec 15, TD 13.
+Average miss per player per game (lower is better). Players scored: Pass yds 36, Rush yds 162, Rec yds 254, Rec 253, TD 208.
 
 ### Season so far (REG-3 to REG-14)
 
 | Option | Pass yds | Rush yds | Rec yds | Rec | TD | Overall vs All team games |
 |---|---:|---:|---:|---:|---:|---:|
-| All team games | 77.59 | 13.95 | 19.37 | 1.52 | 0.44 | 0.0% |
-| Games he played | 67.28 | 13.89 | 19.45 | 1.42 | 0.47 | -2.6% |
-| Smart | 66.01 | 13.66 | 19.01 | 1.41 | 0.40 | -7.1% |
-| Smart+ (tracking) | 65.66 | 13.51 | 19.04 | 1.41 | 0.39 | -7.5% |
-| Smart + market (tracking) | 66.88 | 13.63 | 19.01 | 1.41 | 0.39 | -7.2% |
-| Claude's formula (upcoming games) | 58.06 | 13.55 | 18.45 | 1.46 | 0.37 | -10.7% |
+| All team games | 78.45 | 13.83 | 19.09 | 1.51 | 0.43 | 0.0% |
+| Games he played | 67.41 | 13.77 | 19.21 | 1.41 | 0.46 | -2.6% |
+| Smart | 66.20 | 13.55 | 18.80 | 1.40 | 0.40 | -6.9% |
+| Smart+ (tracking) | 65.56 | 13.42 | 18.81 | 1.40 | 0.39 | -7.4% |
+| Smart + market (tracking) | 67.14 | 13.49 | 18.80 | 1.40 | 0.39 | -7.0% |
+| Claude's formula (upcoming games) | 57.25 | 13.44 | 18.30 | 1.45 | 0.36 | -10.6% |
 
-Average miss per player per game (lower is better). Players scored: Pass yds 356, Rush yds 1571, Rec yds 2500, Rec 2502, TD 1729.
+Average miss per player per game (lower is better). Players scored: Pass yds 389, Rush yds 1721, Rec yds 2739, Rec 2740, TD 1924.
 
 ### Smart settings check (season so far, overall vs All team games)
 
-- pass: 50 → -7.1%, 100 → -7.1%, 200 → -7.0%, 400 → -6.9%
-- rush: 10 → -7.1%, 25 → -7.1%, 50 → -7.1%, 100 → -7.1%
-- rec: 10 → -6.9%, 20 → -7.0%, 40 → -7.1%, 80 → -7.0%
-- td: 100 → -6.9%, 200 → -7.0%, 400 → -7.1%, 1000 → -7.0%
+- pass: 50 → -6.9%, 100 → -6.9%, 200 → -6.8%, 400 → -6.7%
+- rush: 10 → -6.9%, 25 → -6.9%, 50 → -6.9%, 100 → -6.9%
+- rec: 10 → -6.8%, 20 → -6.8%, 40 → -6.9%, 80 → -6.8%
+- td: 100 → -6.7%, 200 → -6.9%, 400 → -6.9%, 1000 → -6.9%
 
-Keep the current settings: nothing tried beats them by half a percentage point or more (current -7.1%).
+Keep the current settings: nothing tried beats them by half a percentage point or more (current -6.9%).
 

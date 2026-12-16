@@ -1,0 +1,1581 @@
+{
+ "fetched": "2026-12-16T17:25:33+11:00",
+ "injuries": [
+  {
+   "teamId": "22",
+   "playerId": "4429071",
+   "name": "Cody Simon",
+   "pos": "LB",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "22",
+   "playerId": "4427728",
+   "name": "Bam Knight",
+   "pos": "RB",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "22",
+   "playerId": "4361272",
+   "name": "Eku Leota",
+   "pos": "LB",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "22",
+   "playerId": "4698113",
+   "name": "Max Melton",
+   "pos": "CB",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "22",
+   "playerId": "4367199",
+   "name": "Jon Gaines II",
+   "pos": "G",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "22",
+   "playerId": "4430841",
+   "name": "Carson Beck",
+   "pos": "QB",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "22",
+   "playerId": "4870808",
+   "name": "Jeremiyah Love",
+   "pos": "RB",
+   "status": "Injured Reserve",
+   "date": "2026-12-07T22:02Z"
+  },
+  {
+   "teamId": "1",
+   "playerId": "4685590",
+   "name": "Cameron Williams",
+   "pos": "OL",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "1",
+   "playerId": "4376288",
+   "name": "LaCale London",
+   "pos": "DE",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "1",
+   "playerId": "4431210",
+   "name": "Beaux Collins",
+   "pos": "WR",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "1",
+   "playerId": "4431194",
+   "name": "Billy Bowman Jr.",
+   "pos": "CB",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "1",
+   "playerId": "4360423",
+   "name": "Michael Penix Jr.",
+   "pos": "QB",
+   "status": "Injured Reserve",
+   "date": "2026-12-10T20:49Z"
+  },
+  {
+   "teamId": "33",
+   "playerId": "3916387",
+   "name": "Lamar Jackson",
+   "pos": "QB",
+   "status": "Injured Reserve",
+   "date": "2026-12-16T01:44Z"
+  },
+  {
+   "teamId": "33",
+   "playerId": "4832793",
+   "name": "Olaivavega Ioane",
+   "pos": "G",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "33",
+   "playerId": "3052743",
+   "name": "Trey Hendrickson",
+   "pos": "LB",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "33",
+   "playerId": "4360939",
+   "name": "Rashod Bateman",
+   "pos": "WR",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "33",
+   "playerId": "4601278",
+   "name": "Nate Wiggins",
+   "pos": "CB",
+   "status": "Questionable",
+   "date": "2026-12-15T00:17Z"
+  },
+  {
+   "teamId": "33",
+   "playerId": "4694334",
+   "name": "Keyon Martin",
+   "pos": "CB",
+   "status": "Questionable",
+   "date": "2026-12-13T21:02Z"
+  },
+  {
+   "teamId": "33",
+   "playerId": "3701582",
+   "name": "Chuma Edoga",
+   "pos": "OT",
+   "status": "Questionable",
+   "date": "2026-12-13T20:43Z"
+  },
+  {
+   "teamId": "33",
+   "playerId": "4696882",
+   "name": "Devontez Walker",
+   "pos": "WR",
+   "status": "Questionable",
+   "date": "2026-12-13T20:32Z"
+  },
+  {
+   "teamId": "33",
+   "playerId": "4697745",
+   "name": "Tyler Loop",
+   "pos": "PK",
+   "status": "Injured Reserve",
+   "date": "2026-12-12T22:12Z"
+  },
+  {
+   "teamId": "33",
+   "playerId": "5083656",
+   "name": "Bilhal Kone",
+   "pos": "CB",
+   "status": "Injured Reserve",
+   "date": "2026-12-10T01:52Z"
+  },
+  {
+   "teamId": "2",
+   "playerId": "4688552",
+   "name": "Keleki Latu",
+   "pos": "TE",
+   "status": "Questionable",
+   "date": "2026-12-16T00:36Z"
+  },
+  {
+   "teamId": "2",
+   "playerId": "4362506",
+   "name": "Greg Rousseau",
+   "pos": "LB",
+   "status": "Questionable",
+   "date": "2026-12-16T00:33Z"
+  },
+  {
+   "teamId": "2",
+   "playerId": "4242433",
+   "name": "Joshua Palmer",
+   "pos": "WR",
+   "status": "Injured Reserve",
+   "date": "2026-12-15T20:18Z"
+  },
+  {
+   "teamId": "2",
+   "playerId": "4401823",
+   "name": "Dee Alford",
+   "pos": "CB",
+   "status": "Injured Reserve",
+   "date": "2026-12-15T19:25Z"
+  },
+  {
+   "teamId": "29",
+   "playerId": "4243256",
+   "name": "Devin Lloyd",
+   "pos": "LB",
+   "status": "Out",
+   "date": "2026-12-15T15:42Z"
+  },
+  {
+   "teamId": "29",
+   "playerId": "2576925",
+   "name": "Darren Waller",
+   "pos": "TE",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "29",
+   "playerId": "4036063",
+   "name": "Patrick Jones II",
+   "pos": "LB",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "29",
+   "playerId": "4362847",
+   "name": "Jaycee Horn",
+   "pos": "CB",
+   "status": "Injured Reserve",
+   "date": "2026-12-14T20:44Z"
+  },
+  {
+   "teamId": "29",
+   "playerId": "4427132",
+   "name": "Ikem Ekwonu",
+   "pos": "OT",
+   "status": "Out",
+   "date": "2026-12-13T01:41Z"
+  },
+  {
+   "teamId": "3",
+   "playerId": "4258595",
+   "name": "Cole Kmet",
+   "pos": "TE",
+   "status": "Injured Reserve",
+   "date": "2026-12-16T01:39Z"
+  },
+  {
+   "teamId": "3",
+   "playerId": "5150662",
+   "name": "Hayden Large",
+   "pos": "TE",
+   "status": "Injured Reserve",
+   "date": "2026-12-16T01:13Z"
+  },
+  {
+   "teamId": "3",
+   "playerId": "4429067",
+   "name": "Clark Phillips III",
+   "pos": "CB",
+   "status": "Questionable",
+   "date": "2026-12-16T01:05Z"
+  },
+  {
+   "teamId": "3",
+   "playerId": "4683553",
+   "name": "Austin Booker",
+   "pos": "DE",
+   "status": "Questionable",
+   "date": "2026-12-16T00:59Z"
+  },
+  {
+   "teamId": "3",
+   "playerId": "4432595",
+   "name": "Ozzy Trapilo",
+   "pos": "OT",
+   "status": "Questionable",
+   "date": "2026-12-16T00:37Z"
+  },
+  {
+   "teamId": "3",
+   "playerId": "3948283",
+   "name": "Stephen Carlson",
+   "pos": "TE",
+   "status": "Injured Reserve",
+   "date": "2026-12-15T22:31Z"
+  },
+  {
+   "teamId": "3",
+   "playerId": "4036261",
+   "name": "Devin Bush",
+   "pos": "LB",
+   "status": "Injured Reserve",
+   "date": "2026-12-15T22:18Z"
+  },
+  {
+   "teamId": "3",
+   "playerId": "4723086",
+   "name": "Colston Loveland",
+   "pos": "TE",
+   "status": "Out",
+   "date": "2026-12-15T19:44Z"
+  },
+  {
+   "teamId": "3",
+   "playerId": "3916577",
+   "name": "Cam Lewis",
+   "pos": "CB",
+   "status": "Doubtful",
+   "date": "2026-12-14T20:32Z"
+  },
+  {
+   "teamId": "5",
+   "playerId": "4685702",
+   "name": "Quinshon Judkins",
+   "pos": "RB",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "5",
+   "playerId": "4832800",
+   "name": "Denzel Boston",
+   "pos": "WR",
+   "status": "Questionable",
+   "date": "2026-12-13T19:23Z"
+  },
+  {
+   "teamId": "6",
+   "playerId": "3676833",
+   "name": "KaVontae Turpin",
+   "pos": "WR",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "6",
+   "playerId": "4426485",
+   "name": "Jonathan Mingo",
+   "pos": "WR",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "6",
+   "playerId": "4242355",
+   "name": "Jake Ferguson",
+   "pos": "TE",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "6",
+   "playerId": "4367210",
+   "name": "Otito Ogbonnia",
+   "pos": "DT",
+   "status": "Questionable",
+   "date": "2026-12-14T21:25Z"
+  },
+  {
+   "teamId": "6",
+   "playerId": "4361579",
+   "name": "Javonte Williams",
+   "pos": "RB",
+   "status": "Questionable",
+   "date": "2026-12-09T00:52Z"
+  },
+  {
+   "teamId": "6",
+   "playerId": "4241389",
+   "name": "CeeDee Lamb",
+   "pos": "WR",
+   "status": "Questionable",
+   "date": "2026-12-09T00:43Z"
+  },
+  {
+   "teamId": "6",
+   "playerId": "4685120",
+   "name": "T.J. Bass",
+   "pos": "G",
+   "status": "Injured Reserve",
+   "date": "2026-12-08T01:09Z"
+  },
+  {
+   "teamId": "6",
+   "playerId": "4870960",
+   "name": "LT Overton",
+   "pos": "DT",
+   "status": "Injured Reserve",
+   "date": "2026-12-08T01:06Z"
+  },
+  {
+   "teamId": "7",
+   "playerId": "4039007",
+   "name": "Taylor Rapp",
+   "pos": "S",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "7",
+   "playerId": "4040608",
+   "name": "Jonathon Cooper",
+   "pos": "LB",
+   "status": "Questionable",
+   "date": "2026-12-13T20:35Z"
+  },
+  {
+   "teamId": "7",
+   "playerId": "4432208",
+   "name": "Caleb Lohner",
+   "pos": "TE",
+   "status": "Injured Reserve",
+   "date": "2026-12-10T00:06Z"
+  },
+  {
+   "teamId": "8",
+   "playerId": "4035270",
+   "name": "Devin Cochran",
+   "pos": "OT",
+   "status": "Out",
+   "date": "2026-12-15T20:13Z"
+  },
+  {
+   "teamId": "8",
+   "playerId": "4429795",
+   "name": "Jahmyr Gibbs",
+   "pos": "RB",
+   "status": "Questionable",
+   "date": "2026-12-15T14:21Z"
+  },
+  {
+   "teamId": "8",
+   "playerId": "4566092",
+   "name": "Ennis Rakestraw Jr.",
+   "pos": "CB",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "8",
+   "playerId": "4361861",
+   "name": "Tyler Lacy",
+   "pos": "DT",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "8",
+   "playerId": "4429187",
+   "name": "Seth McLaughlin",
+   "pos": "C",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "8",
+   "playerId": "2580216",
+   "name": "DeAndre Carter",
+   "pos": "WR",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "8",
+   "playerId": "5081450",
+   "name": "Blake Miller",
+   "pos": "OT",
+   "status": "Out",
+   "date": "2026-12-15T00:49Z"
+  },
+  {
+   "teamId": "8",
+   "playerId": "3045463",
+   "name": "Chuck Clark",
+   "pos": "S",
+   "status": "Suspension",
+   "date": "2026-12-14T21:35Z"
+  },
+  {
+   "teamId": "8",
+   "playerId": "4912274",
+   "name": "Sione Vaki",
+   "pos": "RB",
+   "status": "Questionable",
+   "date": "2026-12-14T19:16Z"
+  },
+  {
+   "teamId": "8",
+   "playerId": "4036507",
+   "name": "Joe Bachie",
+   "pos": "LB",
+   "status": "Injured Reserve",
+   "date": "2026-12-13T00:31Z"
+  },
+  {
+   "teamId": "8",
+   "playerId": "4373825",
+   "name": "Penei Sewell",
+   "pos": "OT",
+   "status": "Injured Reserve",
+   "date": "2026-12-12T23:12Z"
+  },
+  {
+   "teamId": "9",
+   "playerId": "5076652",
+   "name": "Brandon Cisse",
+   "pos": "CB",
+   "status": "Out",
+   "date": "2026-12-15T19:55Z"
+  },
+  {
+   "teamId": "9",
+   "playerId": "4430191",
+   "name": "Skyy Moore",
+   "pos": "WR",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "9",
+   "playerId": "4242390",
+   "name": "Aaron Banks",
+   "pos": "G",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "9",
+   "playerId": "4373423",
+   "name": "Karl Brooks",
+   "pos": "DT",
+   "status": "Doubtful",
+   "date": "2026-12-15T00:10Z"
+  },
+  {
+   "teamId": "9",
+   "playerId": "4360086",
+   "name": "Josh Whyle",
+   "pos": "TE",
+   "status": "Injured Reserve",
+   "date": "2026-12-14T21:52Z"
+  },
+  {
+   "teamId": "9",
+   "playerId": "4572680",
+   "name": "Tucker Kraft",
+   "pos": "TE",
+   "status": "Out",
+   "date": "2026-12-14T21:25Z"
+  },
+  {
+   "teamId": "9",
+   "playerId": "4683059",
+   "name": "Collin Oliver",
+   "pos": "DE",
+   "status": "Injured Reserve",
+   "date": "2026-12-12T01:37Z"
+  },
+  {
+   "teamId": "34",
+   "playerId": "4432699",
+   "name": "Blake Fisher",
+   "pos": "OT",
+   "status": "Out",
+   "date": "2026-12-16T01:54Z"
+  },
+  {
+   "teamId": "34",
+   "playerId": "3043109",
+   "name": "Trent Brown",
+   "pos": "OT",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "34",
+   "playerId": "4429693",
+   "name": "Aireontae Ersery",
+   "pos": "OT",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "34",
+   "playerId": "4033812",
+   "name": "Jake Hansen",
+   "pos": "LB",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "34",
+   "playerId": "4429022",
+   "name": "Kayshon Boutte",
+   "pos": "WR",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "34",
+   "playerId": "4242227",
+   "name": "Ed Ingram",
+   "pos": "G",
+   "status": "Questionable",
+   "date": "2026-12-13T20:45Z"
+  },
+  {
+   "teamId": "34",
+   "playerId": "4695705",
+   "name": "Marlin Klein",
+   "pos": "TE",
+   "status": "Questionable",
+   "date": "2026-12-13T19:40Z"
+  },
+  {
+   "teamId": "11",
+   "playerId": "3843843",
+   "name": "Arden Key",
+   "pos": "DE",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "11",
+   "playerId": "4362523",
+   "name": "Will Mallory",
+   "pos": "TE",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "11",
+   "playerId": "4686468",
+   "name": "Seth McGowan",
+   "pos": "RB",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "11",
+   "playerId": "4427250",
+   "name": "Sauce Gardner",
+   "pos": "CB",
+   "status": "Out",
+   "date": "2026-12-14T21:59Z"
+  },
+  {
+   "teamId": "11",
+   "playerId": "4061956",
+   "name": "Ashton Dulin",
+   "pos": "WR",
+   "status": "Questionable",
+   "date": "2026-12-13T20:52Z"
+  },
+  {
+   "teamId": "11",
+   "playerId": "4240896",
+   "name": "Micheal Clemons",
+   "pos": "DE",
+   "status": "Injured Reserve",
+   "date": "2026-12-13T00:22Z"
+  },
+  {
+   "teamId": "11",
+   "playerId": "4360078",
+   "name": "Alec Pierce",
+   "pos": "WR",
+   "status": "Injured Reserve",
+   "date": "2026-12-07T19:55Z"
+  },
+  {
+   "teamId": "30",
+   "playerId": "4576129",
+   "name": "Jalen McLeod",
+   "pos": "LB",
+   "status": "Questionable",
+   "date": "2026-12-15T20:25Z"
+  },
+  {
+   "teamId": "30",
+   "playerId": "4432620",
+   "name": "Parker Washington",
+   "pos": "WR",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "30",
+   "playerId": "4360310",
+   "name": "Trevor Lawrence",
+   "pos": "QB",
+   "status": "Questionable",
+   "date": "2026-12-15T05:22Z"
+  },
+  {
+   "teamId": "12",
+   "playerId": "4591008",
+   "name": "Omarr Norman-Lott",
+   "pos": "DT",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "12",
+   "playerId": "3139477",
+   "name": "Patrick Mahomes",
+   "pos": "QB",
+   "status": "Questionable",
+   "date": "2026-12-14T13:47Z"
+  },
+  {
+   "teamId": "12",
+   "playerId": "4040432",
+   "name": "L'Jarius Sneed",
+   "pos": "CB",
+   "status": "Injured Reserve",
+   "date": "2026-12-11T22:23Z"
+  },
+  {
+   "teamId": "13",
+   "playerId": "4430896",
+   "name": "JJ Pegues",
+   "pos": "DT",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "13",
+   "playerId": "4685978",
+   "name": "Darrell Luter Jr.",
+   "pos": "CB",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "13",
+   "playerId": "4362999",
+   "name": "Spencer Burford",
+   "pos": "G",
+   "status": "Questionable",
+   "date": "2026-12-15T01:10Z"
+  },
+  {
+   "teamId": "13",
+   "playerId": "4603186",
+   "name": "Jack Bech",
+   "pos": "WR",
+   "status": "Questionable",
+   "date": "2026-12-14T00:32Z"
+  },
+  {
+   "teamId": "24",
+   "playerId": "4242283",
+   "name": "Rashawn Slater",
+   "pos": "OT",
+   "status": "Injured Reserve",
+   "date": "2026-12-16T01:48Z"
+  },
+  {
+   "teamId": "24",
+   "playerId": "3691739",
+   "name": "Derwin James Jr.",
+   "pos": "S",
+   "status": "Injured Reserve",
+   "date": "2026-12-16T01:25Z"
+  },
+  {
+   "teamId": "24",
+   "playerId": "4241597",
+   "name": "Daiyan Henley",
+   "pos": "LB",
+   "status": "Questionable",
+   "date": "2026-12-16T01:22Z"
+  },
+  {
+   "teamId": "24",
+   "playerId": "4430968",
+   "name": "Kimani Vidal",
+   "pos": "RB",
+   "status": "Doubtful",
+   "date": "2026-12-16T01:20Z"
+  },
+  {
+   "teamId": "24",
+   "playerId": "3123076",
+   "name": "David Njoku",
+   "pos": "TE",
+   "status": "Questionable",
+   "date": "2026-12-16T01:19Z"
+  },
+  {
+   "teamId": "24",
+   "playerId": "4686612",
+   "name": "Tre' Harris",
+   "pos": "WR",
+   "status": "Questionable",
+   "date": "2026-12-16T01:14Z"
+  },
+  {
+   "teamId": "24",
+   "playerId": "4373684",
+   "name": "Scott Matlock",
+   "pos": "FB",
+   "status": "Questionable",
+   "date": "2026-12-16T01:00Z"
+  },
+  {
+   "teamId": "24",
+   "playerId": "2579621",
+   "name": "Denzel Perryman",
+   "pos": "LB",
+   "status": "Injured Reserve",
+   "date": "2026-12-15T01:58Z"
+  },
+  {
+   "teamId": "24",
+   "playerId": "4876658",
+   "name": "Travis Burke",
+   "pos": "OT",
+   "status": "Questionable",
+   "date": "2026-12-14T22:01Z"
+  },
+  {
+   "teamId": "14",
+   "playerId": "4428550",
+   "name": "Omar Speights",
+   "pos": "LB",
+   "status": "Doubtful",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "14",
+   "playerId": "4572371",
+   "name": "Josh Wallace",
+   "pos": "CB",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "14",
+   "playerId": "4426512",
+   "name": "Warren McClendon Jr.",
+   "pos": "OT",
+   "status": "Out",
+   "date": "2026-12-15T02:02Z"
+  },
+  {
+   "teamId": "14",
+   "playerId": "4426515",
+   "name": "Puka Nacua",
+   "pos": "WR",
+   "status": "Injured Reserve",
+   "date": "2026-12-14T22:39Z"
+  },
+  {
+   "teamId": "14",
+   "playerId": "16800",
+   "name": "Davante Adams",
+   "pos": "WR",
+   "status": "Injured Reserve",
+   "date": "2026-12-14T22:19Z"
+  },
+  {
+   "teamId": "14",
+   "playerId": "5125875",
+   "name": "Ethan Evans",
+   "pos": "P",
+   "status": "Injured Reserve",
+   "date": "2026-12-08T19:40Z"
+  },
+  {
+   "teamId": "15",
+   "playerId": "4271632",
+   "name": "Austin Jackson",
+   "pos": "OT",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "15",
+   "playerId": "4711533",
+   "name": "Ollie Gordon II",
+   "pos": "RB",
+   "status": "Doubtful",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "15",
+   "playerId": "5144457",
+   "name": "Chukwuebuka Godrick",
+   "pos": "OT",
+   "status": "Injured Reserve",
+   "date": "2026-12-15T01:43Z"
+  },
+  {
+   "teamId": "15",
+   "playerId": "4869579",
+   "name": "Chris Johnson",
+   "pos": "CB",
+   "status": "Injured Reserve",
+   "date": "2026-12-14T20:19Z"
+  },
+  {
+   "teamId": "15",
+   "playerId": "4880236",
+   "name": "Will Kacmarek",
+   "pos": "TE",
+   "status": "Questionable",
+   "date": "2026-12-14T19:59Z"
+  },
+  {
+   "teamId": "15",
+   "playerId": "4242512",
+   "name": "Malik Willis",
+   "pos": "QB",
+   "status": "Injured Reserve",
+   "date": "2026-12-14T17:49Z"
+  },
+  {
+   "teamId": "15",
+   "playerId": "4869645",
+   "name": "Caleb Douglas",
+   "pos": "WR",
+   "status": "Questionable",
+   "date": "2026-12-14T17:19Z"
+  },
+  {
+   "teamId": "15",
+   "playerId": "4567225",
+   "name": "Jaylin Simpson",
+   "pos": "S",
+   "status": "Questionable",
+   "date": "2026-12-13T20:44Z"
+  },
+  {
+   "teamId": "16",
+   "playerId": "4708049",
+   "name": "Gavin Bartholomew",
+   "pos": "TE",
+   "status": "Injured Reserve",
+   "date": "2026-12-15T22:51Z"
+  },
+  {
+   "teamId": "16",
+   "playerId": "3133487",
+   "name": "Andrew Van Ginkel",
+   "pos": "LB",
+   "status": "Injured Reserve",
+   "date": "2026-12-15T22:47Z"
+  },
+  {
+   "teamId": "16",
+   "playerId": "4430656",
+   "name": "Myles Price",
+   "pos": "WR",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "16",
+   "playerId": "4044540",
+   "name": "Isaiah Rodgers",
+   "pos": "CB",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "16",
+   "playerId": "3921690",
+   "name": "Josh Oliver",
+   "pos": "TE",
+   "status": "Injured Reserve",
+   "date": "2026-12-11T22:07Z"
+  },
+  {
+   "teamId": "17",
+   "playerId": "4047646",
+   "name": "A.J. Brown",
+   "pos": "WR",
+   "status": "Injured Reserve",
+   "date": "2026-12-15T21:18Z"
+  },
+  {
+   "teamId": "17",
+   "playerId": "4432710",
+   "name": "TreVeyon Henderson",
+   "pos": "RB",
+   "status": "Injured Reserve",
+   "date": "2026-12-15T19:53Z"
+  },
+  {
+   "teamId": "17",
+   "playerId": "3122793",
+   "name": "Harold Landry III",
+   "pos": "LB",
+   "status": "Out",
+   "date": "2026-12-15T19:10Z"
+  },
+  {
+   "teamId": "17",
+   "playerId": "4240391",
+   "name": "Tommy DeVito",
+   "pos": "QB",
+   "status": "Questionable",
+   "date": "2026-12-15T17:14Z"
+  },
+  {
+   "teamId": "17",
+   "playerId": "4921438",
+   "name": "Caleb Lomu",
+   "pos": "OT",
+   "status": "Doubtful",
+   "date": "2026-12-15T00:33Z"
+  },
+  {
+   "teamId": "17",
+   "playerId": "4431452",
+   "name": "Drake Maye",
+   "pos": "QB",
+   "status": "Out",
+   "date": "2026-12-14T14:23Z"
+  },
+  {
+   "teamId": "18",
+   "playerId": "4426990",
+   "name": "Jalen Moreno-Cropper",
+   "pos": "WR",
+   "status": "Questionable",
+   "date": "2026-12-16T06:01Z"
+  },
+  {
+   "teamId": "18",
+   "playerId": "4429568",
+   "name": "Martin Emerson Jr.",
+   "pos": "CB",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "18",
+   "playerId": "4698597",
+   "name": "Barion Brown",
+   "pos": "WR",
+   "status": "Out",
+   "date": "2026-12-14T21:35Z"
+  },
+  {
+   "teamId": "18",
+   "playerId": "4360689",
+   "name": "Tyler Shough",
+   "pos": "QB",
+   "status": "Out",
+   "date": "2026-12-13T22:14Z"
+  },
+  {
+   "teamId": "18",
+   "playerId": "4241993",
+   "name": "Pete Werner",
+   "pos": "LB",
+   "status": "Questionable",
+   "date": "2026-12-13T21:06Z"
+  },
+  {
+   "teamId": "18",
+   "playerId": "5081999",
+   "name": "CJ Donaldson",
+   "pos": "RB",
+   "status": "Injured Reserve",
+   "date": "2026-12-11T19:48Z"
+  },
+  {
+   "teamId": "19",
+   "playerId": "4426489",
+   "name": "Bryan Hudson",
+   "pos": "C",
+   "status": "Questionable",
+   "date": "2026-12-15T00:43Z"
+  },
+  {
+   "teamId": "19",
+   "playerId": "4373809",
+   "name": "Jevon Holland",
+   "pos": "S",
+   "status": "Questionable",
+   "date": "2026-12-14T19:36Z"
+  },
+  {
+   "teamId": "19",
+   "playerId": "4040655",
+   "name": "Darnell Mooney",
+   "pos": "WR",
+   "status": "Questionable",
+   "date": "2026-12-14T15:58Z"
+  },
+  {
+   "teamId": "19",
+   "playerId": "4036132",
+   "name": "Chauncey Golston",
+   "pos": "DE",
+   "status": "Injured Reserve",
+   "date": "2026-12-13T20:00Z"
+  },
+  {
+   "teamId": "19",
+   "playerId": "4689114",
+   "name": "Jaxson Dart",
+   "pos": "QB",
+   "status": "Injured Reserve",
+   "date": "2026-12-11T22:03Z"
+  },
+  {
+   "teamId": "20",
+   "playerId": "4429636",
+   "name": "Blake Freeland",
+   "pos": "OL",
+   "status": "Injured Reserve",
+   "date": "2026-12-16T01:31Z"
+  },
+  {
+   "teamId": "20",
+   "playerId": "4905597",
+   "name": "Anez Cooper",
+   "pos": "G",
+   "status": "Injured Reserve",
+   "date": "2026-12-13T00:41Z"
+  },
+  {
+   "teamId": "21",
+   "playerId": "3121023",
+   "name": "Dallas Goedert",
+   "pos": "TE",
+   "status": "Questionable",
+   "date": "2026-12-16T01:10Z"
+  },
+  {
+   "teamId": "21",
+   "playerId": "2971027",
+   "name": "Jonathan Jones",
+   "pos": "CB",
+   "status": "Questionable",
+   "date": "2026-12-16T00:56Z"
+  },
+  {
+   "teamId": "21",
+   "playerId": "4685759",
+   "name": "Jalen Carter",
+   "pos": "DT",
+   "status": "Questionable",
+   "date": "2026-12-16T00:51Z"
+  },
+  {
+   "teamId": "21",
+   "playerId": "4432777",
+   "name": "Jeremiah Trotter Jr.",
+   "pos": "LB",
+   "status": "Questionable",
+   "date": "2026-12-16T00:49Z"
+  },
+  {
+   "teamId": "21",
+   "playerId": "4685287",
+   "name": "Jihaad Campbell",
+   "pos": "LB",
+   "status": "Questionable",
+   "date": "2026-12-16T00:48Z"
+  },
+  {
+   "teamId": "21",
+   "playerId": "4245185",
+   "name": "Riq Woolen",
+   "pos": "CB",
+   "status": "Questionable",
+   "date": "2026-12-16T00:46Z"
+  },
+  {
+   "teamId": "21",
+   "playerId": "4715355",
+   "name": "Darius Cooper",
+   "pos": "WR",
+   "status": "Questionable",
+   "date": "2026-12-16T00:44Z"
+  },
+  {
+   "teamId": "21",
+   "playerId": "4567802",
+   "name": "Drew Kendall",
+   "pos": "C",
+   "status": "Questionable",
+   "date": "2026-12-16T00:24Z"
+  },
+  {
+   "teamId": "21",
+   "playerId": "4571162",
+   "name": "Jalyx Hunt",
+   "pos": "LB",
+   "status": "Injured Reserve",
+   "date": "2026-12-16T00:16Z"
+  },
+  {
+   "teamId": "21",
+   "playerId": "3916409",
+   "name": "Jonathan Greenard",
+   "pos": "LB",
+   "status": "Injured Reserve",
+   "date": "2026-12-16T00:10Z"
+  },
+  {
+   "teamId": "21",
+   "playerId": "4428992",
+   "name": "Kelee Ringo",
+   "pos": "CB",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "21",
+   "playerId": "4240456",
+   "name": "Michael Carter II",
+   "pos": "CB",
+   "status": "Questionable",
+   "date": "2026-12-13T20:09Z"
+  },
+  {
+   "teamId": "23",
+   "playerId": "4431590",
+   "name": "Jack Sawyer",
+   "pos": "LB",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "23",
+   "playerId": "4567979",
+   "name": "Brandin Echols",
+   "pos": "CB",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "23",
+   "playerId": "3932886",
+   "name": "Sean Murphy-Bunting",
+   "pos": "CB",
+   "status": "Questionable",
+   "date": "2026-12-15T03:48Z"
+  },
+  {
+   "teamId": "23",
+   "playerId": "4037457",
+   "name": "Travis Homer",
+   "pos": "RB",
+   "status": "Questionable",
+   "date": "2026-12-15T02:17Z"
+  },
+  {
+   "teamId": "23",
+   "playerId": "4608004",
+   "name": "Donte Kent",
+   "pos": "CB",
+   "status": "Out",
+   "date": "2026-12-12T20:41Z"
+  },
+  {
+   "teamId": "23",
+   "playerId": "4368304",
+   "name": "Mason McCormick",
+   "pos": "G",
+   "status": "Injured Reserve",
+   "date": "2026-12-12T00:50Z"
+  },
+  {
+   "teamId": "25",
+   "playerId": "4241464",
+   "name": "Mac Jones",
+   "pos": "QB",
+   "status": "Questionable",
+   "date": "2026-12-16T00:15Z"
+  },
+  {
+   "teamId": "25",
+   "playerId": "4242488",
+   "name": "Deommodore Lenoir",
+   "pos": "CB",
+   "status": "Questionable",
+   "date": "2026-12-15T22:42Z"
+  },
+  {
+   "teamId": "25",
+   "playerId": "4710714",
+   "name": "De'Zhaun Stribling",
+   "pos": "WR",
+   "status": "Injured Reserve",
+   "date": "2026-12-15T22:07Z"
+  },
+  {
+   "teamId": "25",
+   "playerId": "3126486",
+   "name": "Deebo Samuel Sr.",
+   "pos": "WR",
+   "status": "Questionable",
+   "date": "2026-12-15T21:56Z"
+  },
+  {
+   "teamId": "25",
+   "playerId": "16737",
+   "name": "Mike Evans",
+   "pos": "WR",
+   "status": "Questionable",
+   "date": "2026-12-15T21:52Z"
+  },
+  {
+   "teamId": "25",
+   "playerId": "3916903",
+   "name": "Dre Greenlaw",
+   "pos": "LB",
+   "status": "Questionable",
+   "date": "2026-12-15T00:24Z"
+  },
+  {
+   "teamId": "25",
+   "playerId": "5092959",
+   "name": "Dominick Puni",
+   "pos": "G",
+   "status": "Questionable",
+   "date": "2026-12-14T23:05Z"
+  },
+  {
+   "teamId": "25",
+   "playerId": "4565200",
+   "name": "Upton Stout",
+   "pos": "CB",
+   "status": "Questionable",
+   "date": "2026-12-14T23:05Z"
+  },
+  {
+   "teamId": "25",
+   "playerId": "4241807",
+   "name": "Garret Wallow",
+   "pos": "LB",
+   "status": "Questionable",
+   "date": "2026-12-14T23:05Z"
+  },
+  {
+   "teamId": "25",
+   "playerId": "3057524",
+   "name": "Siran Neal",
+   "pos": "S",
+   "status": "Questionable",
+   "date": "2026-12-14T23:04Z"
+  },
+  {
+   "teamId": "25",
+   "playerId": "3116097",
+   "name": "Luke Gifford",
+   "pos": "LB",
+   "status": "Questionable",
+   "date": "2026-12-14T23:02Z"
+  },
+  {
+   "teamId": "26",
+   "playerId": "4245171",
+   "name": "Abraham Lucas",
+   "pos": "OT",
+   "status": "Questionable",
+   "date": "2026-12-16T02:12Z"
+  },
+  {
+   "teamId": "26",
+   "playerId": "3115312",
+   "name": "Jarran Reed",
+   "pos": "DT",
+   "status": "Questionable",
+   "date": "2026-12-16T02:11Z"
+  },
+  {
+   "teamId": "26",
+   "playerId": "16802",
+   "name": "DeMarcus Lawrence",
+   "pos": "LB",
+   "status": "Questionable",
+   "date": "2026-12-16T02:06Z"
+  },
+  {
+   "teamId": "26",
+   "playerId": "3929636",
+   "name": "Irv Charles",
+   "pos": "WR",
+   "status": "Questionable",
+   "date": "2026-12-16T02:06Z"
+  },
+  {
+   "teamId": "26",
+   "playerId": "3129308",
+   "name": "Quenton Nelson",
+   "pos": "G",
+   "status": "Questionable",
+   "date": "2026-12-16T02:03Z"
+  },
+  {
+   "teamId": "26",
+   "playerId": "4032473",
+   "name": "Rashid Shaheed",
+   "pos": "WR",
+   "status": "Questionable",
+   "date": "2026-12-16T02:02Z"
+  },
+  {
+   "teamId": "26",
+   "playerId": "4247808",
+   "name": "Ty Okada",
+   "pos": "S",
+   "status": "Out",
+   "date": "2026-12-15T19:44Z"
+  },
+  {
+   "teamId": "26",
+   "playerId": "4567222",
+   "name": "Nehemiah Pritchett",
+   "pos": "CB",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "26",
+   "playerId": "4429211",
+   "name": "Anthony Bradford",
+   "pos": "G",
+   "status": "Injured Reserve",
+   "date": "2026-12-10T01:48Z"
+  },
+  {
+   "teamId": "26",
+   "playerId": "4685512",
+   "name": "Jadarian Price",
+   "pos": "RB",
+   "status": "Injured Reserve",
+   "date": "2026-12-09T18:22Z"
+  },
+  {
+   "teamId": "27",
+   "playerId": "4034790",
+   "name": "Antoine Winfield Jr.",
+   "pos": "S",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "27",
+   "playerId": "3915777",
+   "name": "Justin Skule",
+   "pos": "OT",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "27",
+   "playerId": "3116165",
+   "name": "Chris Godwin Jr.",
+   "pos": "WR",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "27",
+   "playerId": "3043107",
+   "name": "Alex Anzalone",
+   "pos": "LB",
+   "status": "Questionable",
+   "date": "2026-12-14T20:04Z"
+  },
+  {
+   "teamId": "27",
+   "playerId": "4371733",
+   "name": "Kenny Gainwell",
+   "pos": "RB",
+   "status": "Injured Reserve",
+   "date": "2026-12-02T21:06Z"
+  },
+  {
+   "teamId": "10",
+   "playerId": "4367828",
+   "name": "Truman Jones",
+   "pos": "DE",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "10",
+   "playerId": "4573318",
+   "name": "Dorian Mausi",
+   "pos": "LB",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "10",
+   "playerId": "4240920",
+   "name": "Dan Moore Jr.",
+   "pos": "OT",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "10",
+   "playerId": "4240532",
+   "name": "Tony Adams",
+   "pos": "S",
+   "status": "Questionable",
+   "date": "2026-12-14T19:16Z"
+  },
+  {
+   "teamId": "10",
+   "playerId": "4431437",
+   "name": "JC Latham",
+   "pos": "OT",
+   "status": "Questionable",
+   "date": "2026-12-13T20:46Z"
+  },
+  {
+   "teamId": "10",
+   "playerId": "4876319",
+   "name": "Jackson Slater",
+   "pos": "G",
+   "status": "Injured Reserve",
+   "date": "2026-12-13T00:28Z"
+  },
+  {
+   "teamId": "28",
+   "playerId": "5081432",
+   "name": "Antonio Williams",
+   "pos": "WR",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "28",
+   "playerId": "3929865",
+   "name": "Charles Omenihu",
+   "pos": "DE",
+   "status": "Questionable",
+   "date": "2026-12-15T12:03Z"
+  },
+  {
+   "teamId": "28",
+   "playerId": "4262199",
+   "name": "Sam Cosmi",
+   "pos": "G",
+   "status": "Questionable",
+   "date": "2026-12-15T01:36Z"
+  },
+  {
+   "teamId": "28",
+   "playerId": "4361577",
+   "name": "Dyami Brown",
+   "pos": "WR",
+   "status": "Out",
+   "date": "2026-12-14T20:09Z"
+  },
+  {
+   "teamId": "28",
+   "playerId": "4426948",
+   "name": "Luke McCaffrey",
+   "pos": "WR",
+   "status": "Injured Reserve",
+   "date": "2026-12-12T22:43Z"
+  }
+ ]
+}

@@ -1,185 +1,211 @@
 {
-  "label": "Week 14",
+  "label": "Week 15",
   "games": [
     {
-      "id": "401873119",
-      "start": "2026-12-13T18:00Z",
-      "homeId": "4",
-      "awayId": "12",
+      "id": "401873124",
+      "start": "2026-12-18T01:15Z",
+      "homeId": "24",
+      "awayId": "25",
       "neutral": false,
       "odds": {
         "provider": "DraftKings",
-        "homeId": "4",
-        "spread": 2.5,
-        "overUnder": 48.5
-      }
-    },
-    {
-      "id": "401873110",
-      "start": "2026-12-13T18:00Z",
-      "homeId": "5",
-      "awayId": "1",
-      "neutral": false,
-      "odds": {
-        "provider": "DraftKings",
-        "homeId": "5",
-        "spread": -3,
-        "overUnder": 35.5
-      }
-    },
-    {
-      "id": "401873117",
-      "start": "2026-12-13T18:00Z",
-      "homeId": "8",
-      "awayId": "10",
-      "neutral": false,
-      "odds": {
-        "provider": "DraftKings",
-        "homeId": "8",
-        "spread": -10,
-        "overUnder": 53.5
-      }
-    },
-    {
-      "id": "401873111",
-      "start": "2026-12-13T18:00Z",
-      "homeId": "15",
-      "awayId": "3",
-      "neutral": false,
-      "odds": {
-        "provider": "DraftKings",
-        "homeId": "15",
-        "spread": 15.5,
-        "overUnder": 40.5
-      }
-    },
-    {
-      "id": "401873112",
-      "start": "2026-12-13T18:00Z",
-      "homeId": "20",
-      "awayId": "7",
-      "neutral": false,
-      "odds": {
-        "provider": "DraftKings",
-        "homeId": "20",
-        "spread": 3,
-        "overUnder": 42.5
-      }
-    },
-    {
-      "id": "401873114",
-      "start": "2026-12-13T18:00Z",
-      "homeId": "21",
-      "awayId": "11",
-      "neutral": false,
-      "odds": {
-        "provider": "DraftKings",
-        "homeId": "21",
-        "spread": -3,
-        "overUnder": 42.5
-      }
-    },
-    {
-      "id": "401873113",
-      "start": "2026-12-13T18:00Z",
-      "homeId": "28",
-      "awayId": "34",
-      "neutral": false,
-      "odds": {
-        "provider": "DraftKings",
-        "homeId": "28",
-        "spread": 3,
-        "overUnder": 45.5
-      }
-    },
-    {
-      "id": "401873115",
-      "start": "2026-12-13T18:00Z",
-      "homeId": "29",
-      "awayId": "18",
-      "neutral": false,
-      "odds": {
-        "provider": "DraftKings",
-        "homeId": "29",
-        "spread": -5.5,
-        "overUnder": 45.5
-      }
-    },
-    {
-      "id": "401873116",
-      "start": "2026-12-13T18:00Z",
-      "homeId": "33",
-      "awayId": "27",
-      "neutral": false,
-      "odds": {
-        "provider": "DraftKings",
-        "homeId": "33",
-        "spread": -2.5,
-        "overUnder": 43.5
-      }
-    },
-    {
-      "id": "401873118",
-      "start": "2026-12-13T21:05Z",
-      "homeId": "13",
-      "awayId": "24",
-      "neutral": false,
-      "odds": {
-        "provider": "DraftKings",
-        "homeId": "13",
-        "spread": -3,
-        "overUnder": 43.5
-      }
-    },
-    {
-      "id": "401873120",
-      "start": "2026-12-13T21:25Z",
-      "homeId": "25",
-      "awayId": "14",
-      "neutral": false,
-      "odds": {
-        "provider": "DraftKings",
-        "homeId": "25",
-        "spread": -5.5,
-        "overUnder": 46.5
-      }
-    },
-    {
-      "id": "401873121",
-      "start": "2026-12-13T21:25Z",
-      "homeId": "26",
-      "awayId": "19",
-      "neutral": false,
-      "odds": {
-        "provider": "DraftKings",
-        "homeId": "26",
-        "spread": -9.5,
-        "overUnder": 39.5
-      }
-    },
-    {
-      "id": "401873122",
-      "start": "2026-12-14T01:20Z",
-      "homeId": "9",
-      "awayId": "2",
-      "neutral": false,
-      "odds": {
-        "provider": "DraftKings",
-        "homeId": "9",
-        "spread": 2.5,
+        "homeId": "24",
+        "spread": 10.5,
         "overUnder": 50.5
       }
     },
     {
-      "id": "401873123",
-      "start": "2026-12-15T01:15Z",
-      "homeId": "30",
-      "awayId": "23",
+      "id": "401873125",
+      "start": "2026-12-19T22:00Z",
+      "homeId": "21",
+      "awayId": "26",
       "neutral": false,
       "odds": {
         "provider": "DraftKings",
-        "homeId": "30",
+        "homeId": "21",
+        "spread": 11.5,
+        "overUnder": 39.5
+      }
+    },
+    {
+      "id": "401873126",
+      "start": "2026-12-20T01:20Z",
+      "homeId": "2",
+      "awayId": "3",
+      "neutral": false,
+      "odds": {
+        "provider": "DraftKings",
+        "homeId": "2",
+        "spread": -3,
+        "overUnder": 56.5
+      }
+    },
+    {
+      "id": "401873133",
+      "start": "2026-12-20T18:00Z",
+      "homeId": "9",
+      "awayId": "15",
+      "neutral": false,
+      "odds": {
+        "provider": "DraftKings",
+        "homeId": "9",
+        "spread": -13.5,
+        "overUnder": 42.5
+      }
+    },
+    {
+      "id": "401873131",
+      "start": "2026-12-20T18:00Z",
+      "homeId": "10",
+      "awayId": "11",
+      "neutral": false,
+      "odds": {
+        "provider": "DraftKings",
+        "homeId": "10",
+        "spread": -1.5,
+        "overUnder": 47.5
+      }
+    },
+    {
+      "id": "401873130",
+      "start": "2026-12-20T18:00Z",
+      "homeId": "19",
+      "awayId": "5",
+      "neutral": false,
+      "odds": {
+        "provider": "DraftKings",
+        "homeId": "19",
+        "spread": -3,
+        "overUnder": 41.5
+      }
+    },
+    {
+      "id": "401873128",
+      "start": "2026-12-20T18:00Z",
+      "homeId": "23",
+      "awayId": "33",
+      "neutral": false,
+      "odds": {
+        "provider": "DraftKings",
+        "homeId": "23",
+        "spread": -2.5,
+        "overUnder": 38.5
+      }
+    },
+    {
+      "id": "401873134",
+      "start": "2026-12-20T18:00Z",
+      "homeId": "27",
+      "awayId": "18",
+      "neutral": false,
+      "odds": {
+        "provider": "DraftKings",
+        "homeId": "27",
         "spread": -6.5,
+        "overUnder": 42.5
+      }
+    },
+    {
+      "id": "401873127",
+      "start": "2026-12-20T18:00Z",
+      "homeId": "28",
+      "awayId": "1",
+      "neutral": false,
+      "odds": {
+        "provider": "DraftKings",
+        "homeId": "28",
+        "spread": -5.5,
+        "overUnder": 41.5
+      }
+    },
+    {
+      "id": "401873129",
+      "start": "2026-12-20T18:00Z",
+      "homeId": "29",
+      "awayId": "4",
+      "neutral": false,
+      "odds": {
+        "provider": "DraftKings",
+        "homeId": "29",
+        "spread": 3.5,
+        "overUnder": 55.5
+      }
+    },
+    {
+      "id": "401873132",
+      "start": "2026-12-20T18:00Z",
+      "homeId": "34",
+      "awayId": "30",
+      "neutral": false,
+      "odds": {
+        "provider": "DraftKings",
+        "homeId": "34",
+        "spread": -3.5,
+        "overUnder": 42.5
+      }
+    },
+    {
+      "id": "401873135",
+      "start": "2026-12-20T21:05Z",
+      "homeId": "22",
+      "awayId": "20",
+      "neutral": false,
+      "odds": {
+        "provider": "DraftKings",
+        "homeId": "22",
+        "spread": 4.5,
+        "overUnder": 43.5
+      }
+    },
+    {
+      "id": "401873137",
+      "start": "2026-12-20T21:25Z",
+      "homeId": "13",
+      "awayId": "7",
+      "neutral": false,
+      "odds": {
+        "provider": "DraftKings",
+        "homeId": "13",
+        "spread": 6.5,
+        "overUnder": 44.5
+      }
+    },
+    {
+      "id": "401873136",
+      "start": "2026-12-20T21:25Z",
+      "homeId": "14",
+      "awayId": "6",
+      "neutral": false,
+      "odds": {
+        "provider": "DraftKings",
+        "homeId": "14",
+        "spread": -3.5,
+        "overUnder": 51.5
+      }
+    },
+    {
+      "id": "401873138",
+      "start": "2026-12-21T01:20Z",
+      "homeId": "16",
+      "awayId": "8",
+      "neutral": false,
+      "odds": {
+        "provider": "DraftKings",
+        "homeId": "16",
+        "spread": -4.5,
+        "overUnder": 45.5
+      }
+    },
+    {
+      "id": "401873139",
+      "start": "2026-12-22T01:15Z",
+      "homeId": "12",
+      "awayId": "17",
+      "neutral": false,
+      "odds": {
+        "provider": "DraftKings",
+        "homeId": "12",
+        "spread": -10.5,
         "overUnder": 38.5
       }
     }
