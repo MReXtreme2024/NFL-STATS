@@ -32,7 +32,7 @@
               "passingTouchdowns": "0",
               "interceptions": "0",
               "sacks-sackYardsLost": "5-26",
-              "adjQBR": "40.7",
+              "adjQBR": "39.7",
               "QBRating": "71.7"
             },
             "rushing": {
@@ -60,7 +60,7 @@
               "passingTouchdowns": "1",
               "interceptions": "0",
               "sacks-sackYardsLost": "2-15",
-              "adjQBR": "53.9",
+              "adjQBR": "52.8",
               "QBRating": "103.5"
             }
           }
@@ -76,7 +76,7 @@
               "passingTouchdowns": "0",
               "interceptions": "0",
               "sacks-sackYardsLost": "0-0",
-              "adjQBR": "12.5",
+              "adjQBR": "12.0",
               "QBRating": "87.5"
             },
             "rushing": {
@@ -724,8 +724,8 @@
               "soloTackles": "6",
               "sacks": "1",
               "tacklesForLoss": "1",
-              "passesDefended": "2",
-              "QBHits": "1",
+              "passesDefended": "1",
+              "QBHits": "2",
               "defensiveTouchdowns": "0"
             }
           }
@@ -754,7 +754,7 @@
               "soloTackles": "2",
               "sacks": "1",
               "tacklesForLoss": "1",
-              "passesDefended": "0",
+              "passesDefended": "1",
               "QBHits": "1",
               "defensiveTouchdowns": "0"
             }
@@ -1166,7 +1166,7 @@
     }
   ],
   "odds": {
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "homeId": "13",
     "spread": -3,
     "overUnder": 43.5

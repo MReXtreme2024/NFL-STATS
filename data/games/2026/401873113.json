@@ -32,7 +32,7 @@
               "passingTouchdowns": "1",
               "interceptions": "0",
               "sacks-sackYardsLost": "3-14",
-              "adjQBR": "75.7",
+              "adjQBR": "75.6",
               "QBRating": "99.9"
             },
             "rushing": {
@@ -781,7 +781,7 @@
           "name": "Reed Blankenship",
           "stats": {
             "defensive": {
-              "totalTackles": "11",
+              "totalTackles": "10",
               "soloTackles": "7",
               "sacks": "0",
               "tacklesForLoss": "1",
@@ -841,7 +841,7 @@
           "name": "Wade Woodaz",
           "stats": {
             "defensive": {
-              "totalTackles": "5",
+              "totalTackles": "6",
               "soloTackles": "4",
               "sacks": "0",
               "tacklesForLoss": "0",
@@ -1115,7 +1115,7 @@
     }
   ],
   "odds": {
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "homeId": "28",
     "spread": 3,
     "overUnder": 44.5

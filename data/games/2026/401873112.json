@@ -200,12 +200,12 @@
           }
         },
         {
-          "id": "4426686",
-          "name": "Dane Belton",
+          "id": "14958",
+          "name": "Demario Davis",
           "stats": {
             "defensive": {
-              "totalTackles": "8",
-              "soloTackles": "2",
+              "totalTackles": "7",
+              "soloTackles": "5",
               "sacks": "0",
               "tacklesForLoss": "0",
               "passesDefended": "0",
@@ -215,12 +215,12 @@
           }
         },
         {
-          "id": "14958",
-          "name": "Demario Davis",
+          "id": "4426686",
+          "name": "Dane Belton",
           "stats": {
             "defensive": {
               "totalTackles": "7",
-              "soloTackles": "4",
+              "soloTackles": "2",
               "sacks": "0",
               "tacklesForLoss": "0",
               "passesDefended": "0",
@@ -784,7 +784,7 @@
           "name": "Alex Singleton",
           "stats": {
             "defensive": {
-              "totalTackles": "12",
+              "totalTackles": "13",
               "soloTackles": "5",
               "sacks": "0",
               "tacklesForLoss": "1",
@@ -845,7 +845,7 @@
           "stats": {
             "defensive": {
               "totalTackles": "7",
-              "soloTackles": "3",
+              "soloTackles": "2",
               "sacks": "0.5",
               "tacklesForLoss": "0",
               "passesDefended": "0",
@@ -1228,7 +1228,7 @@
     }
   ],
   "odds": {
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "homeId": "20",
     "spread": 3,
     "overUnder": 43.5

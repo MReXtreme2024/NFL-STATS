@@ -371,12 +371,12 @@
           }
         },
         {
-          "id": "5225251",
-          "name": "Malcolm DeWalt IV",
+          "id": "4714157",
+          "name": "Thomas Incoom",
           "stats": {
             "defensive": {
-              "totalTackles": "2",
-              "soloTackles": "2",
+              "totalTackles": "3",
+              "soloTackles": "0",
               "sacks": "0",
               "tacklesForLoss": "0",
               "passesDefended": "0",
@@ -401,12 +401,12 @@
           }
         },
         {
-          "id": "4714157",
-          "name": "Thomas Incoom",
+          "id": "5225251",
+          "name": "Malcolm DeWalt IV",
           "stats": {
             "defensive": {
               "totalTackles": "2",
-              "soloTackles": "0",
+              "soloTackles": "1",
               "sacks": "0",
               "tacklesForLoss": "0",
               "passesDefended": "0",
@@ -597,7 +597,7 @@
               "passingTouchdowns": "2",
               "interceptions": "2",
               "sacks-sackYardsLost": "3-17",
-              "adjQBR": "74.6",
+              "adjQBR": "74.5",
               "QBRating": "93.4"
             },
             "rushing": {
@@ -1225,7 +1225,7 @@
     }
   ],
   "odds": {
-    "provider": "DraftKings",
+    "provider": "Draft Kings",
     "homeId": "29",
     "spread": -7,
     "overUnder": 45.5
