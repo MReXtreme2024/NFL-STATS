@@ -32,7 +32,7 @@
               "passingTouchdowns": "3",
               "interceptions": "0",
               "sacks-sackYardsLost": "0-0",
-              "adjQBR": "66.6",
+              "adjQBR": "65.0",
               "QBRating": "123.8"
             },
             "rushing": {
@@ -1213,7 +1213,7 @@
     }
   ],
   "odds": {
-    "provider": "Draft Kings",
+    "provider": "DraftKings",
     "homeId": "9",
     "spread": 2.5,
     "overUnder": 51.5

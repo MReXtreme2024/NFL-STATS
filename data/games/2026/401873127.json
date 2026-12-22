@@ -1,0 +1,1231 @@
+{
+  "id": "401873127",
+  "season": 2026,
+  "seasonType": 2,
+  "week": 15,
+  "type": "REG",
+  "start": "2026-12-20T18:00Z",
+  "neutralSite": false,
+  "teams": [
+    {
+      "id": "28",
+      "code": "WSH",
+      "name": "Washington Commanders",
+      "homeAway": "home",
+      "score": 21,
+      "teamStats": {
+        "netPassingYards": "197",
+        "completionAttempts": "16/24",
+        "sacksYardsLost": "2-18",
+        "rushingYards": "80",
+        "rushingAttempts": "23"
+      },
+      "players": [
+        {
+          "id": "4426348",
+          "name": "Jayden Daniels",
+          "stats": {
+            "passing": {
+              "completions/passingAttempts": "15/22",
+              "passingYards": "192",
+              "yardsPerPassAttempt": "8.7",
+              "passingTouchdowns": "2",
+              "interceptions": "2",
+              "sacks-sackYardsLost": "2-18",
+              "adjQBR": "51.8",
+              "QBRating": "87.7"
+            },
+            "rushing": {
+              "rushingAttempts": "6",
+              "rushingYards": "21",
+              "yardsPerRushAttempt": "3.5",
+              "rushingTouchdowns": "0",
+              "longRushing": "7"
+            }
+          }
+        },
+        {
+          "id": "2576980",
+          "name": "Marcus Mariota",
+          "stats": {
+            "passing": {
+              "completions/passingAttempts": "1/2",
+              "passingYards": "23",
+              "yardsPerPassAttempt": "11.5",
+              "passingTouchdowns": "0",
+              "interceptions": "0",
+              "sacks-sackYardsLost": "0-0",
+              "adjQBR": "93.4",
+              "QBRating": "91.7"
+            }
+          }
+        },
+        {
+          "id": "4575131",
+          "name": "Jacory Croskey-Merritt",
+          "stats": {
+            "rushing": {
+              "rushingAttempts": "12",
+              "rushingYards": "34",
+              "yardsPerRushAttempt": "2.8",
+              "rushingTouchdowns": "0",
+              "longRushing": "8"
+            },
+            "fumbles": {
+              "fumbles": "1",
+              "fumblesLost": "1",
+              "fumblesRecovered": "0"
+            }
+          }
+        },
+        {
+          "id": "3068267",
+          "name": "Austin Ekeler",
+          "stats": {
+            "rushing": {
+              "rushingAttempts": "5",
+              "rushingYards": "25",
+              "yardsPerRushAttempt": "5.0",
+              "rushingTouchdowns": "0",
+              "longRushing": "8"
+            }
+          }
+        },
+        {
+          "id": "2976212",
+          "name": "Stefon Diggs",
+          "stats": {
+            "receiving": {
+              "receptions": "5",
+              "receivingYards": "74",
+              "yardsPerReception": "14.8",
+              "receivingTouchdowns": "0",
+              "longReception": "25",
+              "receivingTargets": "6"
+            }
+          }
+        },
+        {
+          "id": "5081432",
+          "name": "Antonio Williams",
+          "stats": {
+            "receiving": {
+              "receptions": "4",
+              "receivingYards": "46",
+              "yardsPerReception": "11.5",
+              "receivingTouchdowns": "1",
+              "longReception": "21",
+              "receivingTargets": "5"
+            }
+          }
+        },
+        {
+          "id": "4567156",
+          "name": "Treylon Burks",
+          "stats": {
+            "receiving": {
+              "receptions": "3",
+              "receivingYards": "44",
+              "yardsPerReception": "14.7",
+              "receivingTouchdowns": "1",
+              "longReception": "23",
+              "receivingTargets": "4"
+            },
+            "fumbles": {
+              "fumbles": "1",
+              "fumblesLost": "0",
+              "fumblesRecovered": "1"
+            },
+            "puntReturns": {
+              "puntReturns": "2",
+              "puntReturnYards": "18",
+              "yardsPerPuntReturn": "9.0",
+              "longPuntReturn": "18",
+              "puntReturnTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "4697815",
+          "name": "Rachaad White",
+          "stats": {
+            "receiving": {
+              "receptions": "2",
+              "receivingYards": "34",
+              "yardsPerReception": "17.0",
+              "receivingTouchdowns": "0",
+              "longReception": "35",
+              "receivingTargets": "2"
+            },
+            "kickReturns": {
+              "kickReturns": "4",
+              "kickReturnYards": "82",
+              "yardsPerKickReturn": "20.5",
+              "longKickReturn": "24",
+              "kickReturnTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "4360635",
+          "name": "Chig Okonkwo",
+          "stats": {
+            "receiving": {
+              "receptions": "1",
+              "receivingYards": "9",
+              "yardsPerReception": "9.0",
+              "receivingTouchdowns": "0",
+              "longReception": "9",
+              "receivingTargets": "2"
+            }
+          }
+        },
+        {
+          "id": "4683111",
+          "name": "Jaden Bradley",
+          "stats": {
+            "receiving": {
+              "receptions": "1",
+              "receivingYards": "8",
+              "yardsPerReception": "8.0",
+              "receivingTouchdowns": "0",
+              "longReception": "8",
+              "receivingTargets": "3"
+            },
+            "defensive": {
+              "totalTackles": "1",
+              "soloTackles": "1",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "0",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "3930066",
+          "name": "Van Jefferson",
+          "stats": {
+            "receiving": {
+              "receptions": "0",
+              "receivingYards": "0",
+              "yardsPerReception": "0.0",
+              "receivingTouchdowns": "0",
+              "longReception": "0",
+              "receivingTargets": "1"
+            }
+          }
+        },
+        {
+          "id": "4690923",
+          "name": "Ben Sinnott",
+          "stats": {
+            "receiving": {
+              "receptions": "0",
+              "receivingYards": "0",
+              "yardsPerReception": "0.0",
+              "receivingTouchdowns": "0",
+              "longReception": "0",
+              "receivingTargets": "1"
+            }
+          }
+        },
+        {
+          "id": "5081807",
+          "name": "Sonny Styles",
+          "stats": {
+            "fumbles": {
+              "fumbles": "0",
+              "fumblesLost": "0",
+              "fumblesRecovered": "1"
+            },
+            "defensive": {
+              "totalTackles": "20",
+              "soloTackles": "8",
+              "sacks": "0",
+              "tacklesForLoss": "2",
+              "passesDefended": "0",
+              "QBHits": "0",
+              "defensiveTouchdowns": "1"
+            }
+          }
+        },
+        {
+          "id": "3127273",
+          "name": "Frankie Luvu",
+          "stats": {
+            "defensive": {
+              "totalTackles": "12",
+              "soloTackles": "2",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "1",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "3125248",
+          "name": "Jeremy Reaves",
+          "stats": {
+            "defensive": {
+              "totalTackles": "8",
+              "soloTackles": "5",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "0",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "4239694",
+          "name": "Amik Robertson",
+          "stats": {
+            "defensive": {
+              "totalTackles": "7",
+              "soloTackles": "4",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "2",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            },
+            "interceptions": {
+              "interceptions": "1",
+              "interceptionYards": "0",
+              "interceptionTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "4574689",
+          "name": "Trey Amos",
+          "stats": {
+            "defensive": {
+              "totalTackles": "7",
+              "soloTackles": "3",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "0",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "4426403",
+          "name": "Nick Cross",
+          "stats": {
+            "defensive": {
+              "totalTackles": "6",
+              "soloTackles": "4",
+              "sacks": "0",
+              "tacklesForLoss": "2",
+              "passesDefended": "1",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "2980080",
+          "name": "Deatrich Wise Jr.",
+          "stats": {
+            "defensive": {
+              "totalTackles": "5",
+              "soloTackles": "3",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "0",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "4360378",
+          "name": "Quan Martin",
+          "stats": {
+            "defensive": {
+              "totalTackles": "5",
+              "soloTackles": "3",
+              "sacks": "0",
+              "tacklesForLoss": "1",
+              "passesDefended": "0",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "3052059",
+          "name": "Daniel Ekuale",
+          "stats": {
+            "defensive": {
+              "totalTackles": "2",
+              "soloTackles": "1",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "0",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "4430560",
+          "name": "Jer'Zhan Newton",
+          "stats": {
+            "defensive": {
+              "totalTackles": "2",
+              "soloTackles": "1",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "0",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "4242205",
+          "name": "K'Lavon Chaisson",
+          "stats": {
+            "defensive": {
+              "totalTackles": "2",
+              "soloTackles": "0",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "1",
+              "QBHits": "2",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "3928979",
+          "name": "Dorance Armstrong",
+          "stats": {
+            "defensive": {
+              "totalTackles": "1",
+              "soloTackles": "1",
+              "sacks": "1",
+              "tacklesForLoss": "1",
+              "passesDefended": "0",
+              "QBHits": "1",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "3929956",
+          "name": "Tim Settle",
+          "stats": {
+            "defensive": {
+              "totalTackles": "1",
+              "soloTackles": "1",
+              "sacks": "1",
+              "tacklesForLoss": "1",
+              "passesDefended": "0",
+              "QBHits": "2",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "4361422",
+          "name": "Odafe Oweh",
+          "stats": {
+            "defensive": {
+              "totalTackles": "1",
+              "soloTackles": "1",
+              "sacks": "0",
+              "tacklesForLoss": "1",
+              "passesDefended": "0",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "4427984",
+          "name": "Kain Medrano",
+          "stats": {
+            "defensive": {
+              "totalTackles": "1",
+              "soloTackles": "1",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "0",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "4685326",
+          "name": "Josh Conerly Jr.",
+          "stats": {
+            "defensive": {
+              "totalTackles": "1",
+              "soloTackles": "1",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "0",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "3886601",
+          "name": "Shy Tuttle",
+          "stats": {
+            "defensive": {
+              "totalTackles": "1",
+              "soloTackles": "0",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "1",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "3943270",
+          "name": "Rasul Douglas",
+          "stats": {
+            "defensive": {
+              "totalTackles": "1",
+              "soloTackles": "0",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "1",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "4429185",
+          "name": "Austin Keys",
+          "stats": {
+            "defensive": {
+              "totalTackles": "1",
+              "soloTackles": "0",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "0",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "4572460",
+          "name": "Tyler Owens",
+          "stats": {
+            "defensive": {
+              "totalTackles": "1",
+              "soloTackles": "0",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "0",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "5081392",
+          "name": "Joshua Josephs",
+          "stats": {
+            "defensive": {
+              "totalTackles": "1",
+              "soloTackles": "0",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "0",
+              "QBHits": "1",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "5081335",
+          "name": "Drew Stevens",
+          "stats": {
+            "kicking": {
+              "fieldGoalsMade/fieldGoalAttempts": "0/1",
+              "fieldGoalPct": "0.0",
+              "longFieldGoalMade": "0",
+              "extraPointsMade/extraPointAttempts": "3/3",
+              "totalKickingPoints": "3"
+            }
+          }
+        },
+        {
+          "id": "16166",
+          "name": "Tress Way",
+          "stats": {
+            "punting": {
+              "punts": "4",
+              "puntYards": "186",
+              "grossAvgPuntYards": "46.5",
+              "touchbacks": "1",
+              "puntsInside20": "3",
+              "longPunt": "57"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "1",
+      "code": "ATL",
+      "name": "Atlanta Falcons",
+      "homeAway": "away",
+      "score": 22,
+      "teamStats": {
+        "netPassingYards": "297",
+        "completionAttempts": "24/37",
+        "sacksYardsLost": "2-12",
+        "rushingYards": "103",
+        "rushingAttempts": "36"
+      },
+      "players": [
+        {
+          "id": "14012",
+          "name": "Andy Dalton",
+          "stats": {
+            "passing": {
+              "completions/passingAttempts": "24/37",
+              "passingYards": "309",
+              "yardsPerPassAttempt": "8.4",
+              "passingTouchdowns": "3",
+              "interceptions": "1",
+              "sacks-sackYardsLost": "2-12",
+              "adjQBR": "48.1",
+              "QBRating": "106.7"
+            },
+            "rushing": {
+              "rushingAttempts": "2",
+              "rushingYards": "-1",
+              "yardsPerRushAttempt": "-0.5",
+              "rushingTouchdowns": "0",
+              "longRushing": "0"
+            },
+            "fumbles": {
+              "fumbles": "1",
+              "fumblesLost": "0",
+              "fumblesRecovered": "0"
+            }
+          }
+        },
+        {
+          "id": "4430807",
+          "name": "Bijan Robinson",
+          "stats": {
+            "rushing": {
+              "rushingAttempts": "23",
+              "rushingYards": "68",
+              "yardsPerRushAttempt": "3.0",
+              "rushingTouchdowns": "0",
+              "longRushing": "7"
+            },
+            "receiving": {
+              "receptions": "3",
+              "receivingYards": "37",
+              "yardsPerReception": "12.3",
+              "receivingTouchdowns": "0",
+              "longReception": "17",
+              "receivingTargets": "3"
+            },
+            "fumbles": {
+              "fumbles": "1",
+              "fumblesLost": "1",
+              "fumblesRecovered": "0"
+            }
+          }
+        },
+        {
+          "id": "4241474",
+          "name": "Brian Robinson Jr.",
+          "stats": {
+            "rushing": {
+              "rushingAttempts": "11",
+              "rushingYards": "36",
+              "yardsPerRushAttempt": "3.3",
+              "rushingTouchdowns": "0",
+              "longRushing": "13"
+            },
+            "receiving": {
+              "receptions": "2",
+              "receivingYards": "12",
+              "yardsPerReception": "6.0",
+              "receivingTouchdowns": "0",
+              "longReception": "7",
+              "receivingTargets": "3"
+            }
+          }
+        },
+        {
+          "id": "4870612",
+          "name": "Zachariah Branch",
+          "stats": {
+            "receiving": {
+              "receptions": "3",
+              "receivingYards": "81",
+              "yardsPerReception": "27.0",
+              "receivingTouchdowns": "1",
+              "longReception": "42",
+              "receivingTargets": "4"
+            },
+            "kickReturns": {
+              "kickReturns": "2",
+              "kickReturnYards": "44",
+              "yardsPerKickReturn": "22.0",
+              "longKickReturn": "27",
+              "kickReturnTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "4361409",
+          "name": "Jahan Dotson",
+          "stats": {
+            "receiving": {
+              "receptions": "4",
+              "receivingYards": "80",
+              "yardsPerReception": "20.0",
+              "receivingTouchdowns": "1",
+              "longReception": "38",
+              "receivingTargets": "7"
+            }
+          }
+        },
+        {
+          "id": "4360248",
+          "name": "Kyle Pitts Sr.",
+          "stats": {
+            "receiving": {
+              "receptions": "6",
+              "receivingYards": "57",
+              "yardsPerReception": "9.5",
+              "receivingTouchdowns": "1",
+              "longReception": "14",
+              "receivingTargets": "8"
+            }
+          }
+        },
+        {
+          "id": "4035886",
+          "name": "Khalil Herbert",
+          "stats": {
+            "receiving": {
+              "receptions": "2",
+              "receivingYards": "19",
+              "yardsPerReception": "9.5",
+              "receivingTouchdowns": "0",
+              "longReception": "10",
+              "receivingTargets": "2"
+            },
+            "kickReturns": {
+              "kickReturns": "1",
+              "kickReturnYards": "25",
+              "yardsPerKickReturn": "25.0",
+              "longKickReturn": "25",
+              "kickReturnTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "4369886",
+          "name": "Chris Blair",
+          "stats": {
+            "receiving": {
+              "receptions": "2",
+              "receivingYards": "13",
+              "yardsPerReception": "6.5",
+              "receivingTouchdowns": "0",
+              "longReception": "7",
+              "receivingTargets": "4"
+            },
+            "defensive": {
+              "totalTackles": "1",
+              "soloTackles": "1",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "0",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "4035020",
+          "name": "Charlie Woerner",
+          "stats": {
+            "receiving": {
+              "receptions": "1",
+              "receivingYards": "6",
+              "yardsPerReception": "6.0",
+              "receivingTouchdowns": "0",
+              "longReception": "6",
+              "receivingTargets": "2"
+            },
+            "fumbles": {
+              "fumbles": "0",
+              "fumblesLost": "0",
+              "fumblesRecovered": "1"
+            }
+          }
+        },
+        {
+          "id": "3043275",
+          "name": "Austin Hooper",
+          "stats": {
+            "receiving": {
+              "receptions": "1",
+              "receivingYards": "4",
+              "yardsPerReception": "4.0",
+              "receivingTouchdowns": "0",
+              "longReception": "4",
+              "receivingTargets": "2"
+            }
+          }
+        },
+        {
+          "id": "4426502",
+          "name": "Drake London",
+          "stats": {
+            "receiving": {
+              "receptions": "0",
+              "receivingYards": "0",
+              "yardsPerReception": "0.0",
+              "receivingTouchdowns": "0",
+              "longReception": "0",
+              "receivingTargets": "1"
+            }
+          }
+        },
+        {
+          "id": "4431005",
+          "name": "Xavier Watts",
+          "stats": {
+            "fumbles": {
+              "fumbles": "0",
+              "fumblesLost": "0",
+              "fumblesRecovered": "1"
+            },
+            "defensive": {
+              "totalTackles": "2",
+              "soloTackles": "1",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "0",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "4567111",
+          "name": "DeMarcco Hellams",
+          "stats": {
+            "defensive": {
+              "totalTackles": "8",
+              "soloTackles": "5",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "2",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            },
+            "interceptions": {
+              "interceptions": "2",
+              "interceptionYards": "40",
+              "interceptionTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "4376288",
+          "name": "LaCale London",
+          "stats": {
+            "defensive": {
+              "totalTackles": "4",
+              "soloTackles": "2",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "0",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "4361510",
+          "name": "Cameron Thomas",
+          "stats": {
+            "defensive": {
+              "totalTackles": "3",
+              "soloTackles": "3",
+              "sacks": "1",
+              "tacklesForLoss": "1",
+              "passesDefended": "0",
+              "QBHits": "2",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "4239995",
+          "name": "A.J. Terrell Jr.",
+          "stats": {
+            "defensive": {
+              "totalTackles": "3",
+              "soloTackles": "3",
+              "sacks": "0",
+              "tacklesForLoss": "1",
+              "passesDefended": "0",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "4240596",
+          "name": "C.J. Henderson",
+          "stats": {
+            "defensive": {
+              "totalTackles": "3",
+              "soloTackles": "3",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "0",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "4595343",
+          "name": "Kendal Daniels",
+          "stats": {
+            "defensive": {
+              "totalTackles": "3",
+              "soloTackles": "3",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "0",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "4431567",
+          "name": "Maason Smith",
+          "stats": {
+            "defensive": {
+              "totalTackles": "3",
+              "soloTackles": "1",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "0",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "4360807",
+          "name": "Yasir Abdullah",
+          "stats": {
+            "defensive": {
+              "totalTackles": "2",
+              "soloTackles": "2",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "0",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "4870988",
+          "name": "Avieon Terrell",
+          "stats": {
+            "defensive": {
+              "totalTackles": "2",
+              "soloTackles": "2",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "0",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "3050916",
+          "name": "Mike Ford Jr.",
+          "stats": {
+            "defensive": {
+              "totalTackles": "2",
+              "soloTackles": "1",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "0",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "3895841",
+          "name": "Mike Hughes",
+          "stats": {
+            "defensive": {
+              "totalTackles": "2",
+              "soloTackles": "1",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "0",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "4360255",
+          "name": "Brian Asamoah II",
+          "stats": {
+            "defensive": {
+              "totalTackles": "2",
+              "soloTackles": "1",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "0",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "4426412",
+          "name": "Zach Harrison",
+          "stats": {
+            "defensive": {
+              "totalTackles": "2",
+              "soloTackles": "1",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "0",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "4427090",
+          "name": "Brandon Dorlus",
+          "stats": {
+            "defensive": {
+              "totalTackles": "2",
+              "soloTackles": "1",
+              "sacks": "0",
+              "tacklesForLoss": "1",
+              "passesDefended": "0",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "4685502",
+          "name": "Harold Perkins Jr.",
+          "stats": {
+            "defensive": {
+              "totalTackles": "2",
+              "soloTackles": "1",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "0",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "3043168",
+          "name": "Za'Darius Smith",
+          "stats": {
+            "defensive": {
+              "totalTackles": "1",
+              "soloTackles": "1",
+              "sacks": "1",
+              "tacklesForLoss": "1",
+              "passesDefended": "0",
+              "QBHits": "1",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "4249624",
+          "name": "Nick Muse",
+          "stats": {
+            "defensive": {
+              "totalTackles": "1",
+              "soloTackles": "1",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "0",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "4427479",
+          "name": "Jamal Hill",
+          "stats": {
+            "defensive": {
+              "totalTackles": "1",
+              "soloTackles": "1",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "0",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "4430411",
+          "name": "Jammie Robinson",
+          "stats": {
+            "defensive": {
+              "totalTackles": "1",
+              "soloTackles": "1",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "0",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "4429014",
+          "name": "Gervon Dexter Sr.",
+          "stats": {
+            "defensive": {
+              "totalTackles": "1",
+              "soloTackles": "0",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "0",
+              "QBHits": "1",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "5081394",
+          "name": "James Pearce Jr.",
+          "stats": {
+            "defensive": {
+              "totalTackles": "1",
+              "soloTackles": "0",
+              "sacks": "0",
+              "tacklesForLoss": "0",
+              "passesDefended": "0",
+              "QBHits": "0",
+              "defensiveTouchdowns": "0"
+            }
+          }
+        },
+        {
+          "id": "4372066",
+          "name": "Jake Moody",
+          "stats": {
+            "kicking": {
+              "fieldGoalsMade/fieldGoalAttempts": "0/0",
+              "fieldGoalPct": "0.0",
+              "longFieldGoalMade": "0",
+              "extraPointsMade/extraPointAttempts": "2/2",
+              "totalKickingPoints": "2"
+            }
+          }
+        },
+        {
+          "id": "3931395",
+          "name": "Jake Bailey",
+          "stats": {
+            "punting": {
+              "punts": "3",
+              "puntYards": "150",
+              "grossAvgPuntYards": "50.0",
+              "touchbacks": "1",
+              "puntsInside20": "0",
+              "longPunt": "53"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "scoringPlays": [
+    {
+      "teamId": "28",
+      "type": "TD",
+      "scoringType": "TD",
+      "text": "Treylon Burks 13 Yd pass from Jayden Daniels (Drew Stevens Kick)"
+    },
+    {
+      "teamId": "1",
+      "type": "TD",
+      "scoringType": "TD",
+      "text": "Kyle Pitts Sr. 7 Yd pass from Andy Dalton (Jake Moody Kick)"
+    },
+    {
+      "teamId": "28",
+      "type": "TD",
+      "scoringType": "TD",
+      "text": "Sonny Styles 57 Yd Fumble Return (Drew Stevens Kick)"
+    },
+    {
+      "teamId": "1",
+      "type": "TD",
+      "scoringType": "TD",
+      "text": "Jahan Dotson 15 Yd pass from Andy Dalton (Jake Moody Kick)"
+    },
+    {
+      "teamId": "28",
+      "type": "TD",
+      "scoringType": "TD",
+      "text": "Antonio Williams 21 Yd pass from Jayden Daniels (Drew Stevens Kick)"
+    },
+    {
+      "teamId": "1",
+      "type": "TD",
+      "scoringType": "TD",
+      "text": "Zachariah Branch 29 Yd pass from Andy Dalton (Andy Dalton Pass to Chris Blair for Two-Point Conversion)"
+    }
+  ],
+  "odds": {
+    "provider": "DraftKings",
+    "homeId": "28",
+    "spread": -5.5,
+    "overUnder": 43.5
+  }
+}
