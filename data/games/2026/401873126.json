@@ -201,6 +201,17 @@
           }
         },
         {
+          "id": "2976549",
+          "name": "Reid Ferguson",
+          "stats": {
+            "fumbles": {
+              "fumbles": "1",
+              "fumblesLost": "0",
+              "fumblesRecovered": "0"
+            }
+          }
+        },
+        {
           "id": "4259166",
           "name": "Terrel Bernard",
           "stats": {
@@ -255,7 +266,7 @@
               "sacks": "0",
               "tacklesForLoss": "0",
               "passesDefended": "0",
-              "QBHits": "0",
+              "QBHits": "1",
               "defensiveTouchdowns": "0"
             }
           }

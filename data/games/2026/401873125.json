@@ -254,7 +254,7 @@
           "stats": {
             "defensive": {
               "totalTackles": "16",
-              "soloTackles": "11",
+              "soloTackles": "10",
               "sacks": "0",
               "tacklesForLoss": "0",
               "passesDefended": "0",
@@ -373,7 +373,7 @@
           "name": "Jonathan Jones",
           "stats": {
             "defensive": {
-              "totalTackles": "2",
+              "totalTackles": "3",
               "soloTackles": "1",
               "sacks": "0",
               "tacklesForLoss": "0",
@@ -542,7 +542,7 @@
               "passingTouchdowns": "2",
               "interceptions": "0",
               "sacks-sackYardsLost": "2-17",
-              "adjQBR": "75.8",
+              "adjQBR": "75.9",
               "QBRating": "121.3"
             },
             "rushing": {
